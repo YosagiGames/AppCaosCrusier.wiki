@@ -9,6 +9,11 @@ Nesta página se encontrão todas as explicações e imagens do aplicativo de Ca
 
 ## Protótipo
 ![Todas as páginas do aplicativo](https://github.com/YosagiGames/AppCaosCruiser/assets/128494725/e183dfbe-c5ae-4b78-b2ad-f404f92121a9) <br>
+Para a prototipação, foi pensado como seria a disposição de informações do aplicativo considerando:
+- Quantidade de telas desejada;
+- Quais informações serão usadas;
+- Quantidade de imagens a serem usadas desejada. <br>
+As cores escolhidas para o design do aplicativo visam fazer uma ligação com elementos de corrida onde: a cor de fundo representa o asfalto parcialmente iluminado e a cor vermelha é análoga à lanterna traseira de carro, pois normalmente jogos de corrida (e conteúdos corridas num geral) exibem a parte de trás do automóvel da mesma forma que será a visão do jogador de Caos Cruiser.
 
 ### Home
 ![Tela: Home](https://github.com/YosagiGames/AppCaosCruiser/assets/128494725/53dcc5c2-2504-426a-8ec8-2dffa2f9b6f8) <br>
