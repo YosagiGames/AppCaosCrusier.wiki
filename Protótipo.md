@@ -21,7 +21,6 @@ A tela "Home" será a tela inicial do aplicativo introduzindo Caos Cruiser usand
 
 ### Sobre o jogo
 ![Tela: Sobre o jogo](https://github.com/YosagiGames/AppCaosCruiser/assets/128494725/dc61362a-921c-485c-9c9a-e9d977aa42cc) <br>
-Nesta tela terá uma imagem do jogo e uma descrição mais detalhada do jogo contendo:
 A tela "Sobre o jogo" será a segunda tela do aplicativo, que fará uma introdução mais aprofundada de Caos Cruiser, na qual terá uma imagem do jogo e um texto detalhado que irá conter as seguintes informações:
 - Porque estamos fazendo Caos Cruiser;
 - Objetivo do jogo;
@@ -29,7 +28,6 @@ A tela "Sobre o jogo" será a segunda tela do aplicativo, que fará uma introdu�
 
 ### Personagens
 ![Tela: Personagens](https://github.com/YosagiGames/AppCaosCruiser/assets/128494725/011c2980-af45-4e29-a732-f6942aecd188) <br>
-Nesta tela terá um carrossel de imagens dos personagens de Caos Cruiser contendo as seguintes informações no texto:
 A tela "Personagens" será uma página que irá falar sobre as personagens de Caos Cruiser (as quais são os carros) usando um carrossel de imagens com um texto descritivo que contém as informações a seguir:
 - Nome do carro;
 - Nome do/a piloto;
