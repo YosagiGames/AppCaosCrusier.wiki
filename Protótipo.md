@@ -7,6 +7,8 @@ Nesta página se encontrão todas as explicações e imagens do aplicativo de Ca
 - Image
 - SingleChildScrollView
 
+Para ver mais sobre como serão implementados na aplicação: <a href="https://github.com/YosagiGames/AppCaosCruiser/wiki/Widgets"> Widgets do App </a>.
+
 ## Protótipo
 Para a prototipação, foi pensado como seria a disposição de informações do aplicativo considerando:
 - Quantidade de telas desejada;
