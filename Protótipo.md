@@ -5,6 +5,7 @@ Nesta página se encontrão todas as explicações e imagens do aplicativo de Ca
 - BottomNavigationBar
 - Text
 - Image
+- SingleChildScrollView
 
 ## Protótipo
 Para a prototipação, foi pensado como seria a disposição de informações do aplicativo considerando:
