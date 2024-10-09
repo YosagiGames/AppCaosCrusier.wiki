@@ -5,9 +5,11 @@ Nesta página se encontrão todas as explicações e imagens do aplicativo de Ca
 - BottomNavigationBar
 - Text
 - Image
+- Icon
 - SingleChildScrollView
+- ListView
 
-Para ver mais sobre como serão implementados na aplicação: <a href="https://github.com/YosagiGames/AppCaosCruiser/wiki/Widgets"> Widgets do App </a>.
+Para ver mais sobre como os widgets serão implementados na aplicação: <a href="https://github.com/YosagiGames/AppCaosCruiser/wiki/Widgets"> Widgets do App </a>.
 
 ## Protótipo
 Para a prototipação, foi pensado como seria a disposição de informações do aplicativo considerando:
@@ -15,14 +17,12 @@ Para a prototipação, foi pensado como seria a disposição de informações do
 - Quais informações serão usadas;
 - Quantidade de imagens a serem usadas desejada. <br>
 
-As cores escolhidas para o design do aplicativo visam fazer uma ligação com elementos de corrida onde: a cor de fundo representa o asfalto parcialmente iluminado e a cor vermelha é análoga à lanterna traseira de carro, pois normalmente jogos de corrida (e conteúdos corridas num geral) exibem a parte de trás do automóvel da mesma forma que será a visão do jogador de Caos Cruiser.
-
 ### Home
-![home](https://github.com/user-attachments/assets/3adc38f0-1f7a-4448-a892-83eb46c8f963) <br>
+![home](https://github.com/user-attachments/assets/e7e2ab14-51bf-435e-89d2-d92c6f831f12) <br>
 A tela "Home" será a tela inicial do aplicativo introduzindo Caos Cruiser usando a sua capa de comercialização juntamente de sua sinopse.
 
 ### Sobre o jogo
-![sobre o jogo](https://github.com/user-attachments/assets/da54f83a-b390-4023-8101-5a6c38b263b3) <br>
+![sobre o jogo](https://github.com/user-attachments/assets/61211f6c-1811-4088-bbee-b49ad5b23827) <br>
 A tela "Sobre o jogo" será a segunda tela do aplicativo, que fará uma introdução mais aprofundada de Caos Cruiser, na qual terá uma imagem do jogo e um texto detalhado que irá conter as seguintes informações:
 - Contexto;
 - Características gerais;
@@ -30,12 +30,16 @@ A tela "Sobre o jogo" será a segunda tela do aplicativo, que fará uma introdu�
 - A temática do jogo;
 - O porquê de estarmos fazendo Caos Cruiser.
 
+### História
+![história](https://github.com/user-attachments/assets/7d241bf7-e35a-4e0f-aa04-213ed9dfc4eb) <br>
+
+
 ### Arte
-![arte](https://github.com/user-attachments/assets/1dc454ff-9e85-4aad-99e2-08a94a7588c0) <br>
+![arte](https://github.com/user-attachments/assets/60043bce-41df-402e-92c4-7b13d360d5c9) <br>
 
 
 ### Carros
-![carros](https://github.com/user-attachments/assets/a1e0f6f1-9fd8-412f-a13e-193c4a338b9b) <br>
+![carros](https://github.com/user-attachments/assets/da63f375-b3c1-4925-9263-30b558b69cfb) <br>
 A tela "Personagens" será uma página que irá falar sobre as personagens de Caos Cruiser (as quais são os carros) usando um carrossel de imagens com um texto descritivo que contém as informações a seguir:
 - Nome do carro;
 - Nome do/a piloto;
@@ -43,7 +47,7 @@ A tela "Personagens" será uma página que irá falar sobre as personagens de Ca
 - Habilidades.
 
 ### Cenários
-![cenarios](https://github.com/user-attachments/assets/a1ee5977-1b25-4c61-b295-6d88ceb5f3b2) <br>
+![cenarios](https://github.com/user-attachments/assets/7457d479-def9-44f9-b1c6-8233eb6f5400) <br>
 Por fim, a tela "Cenários" irá tratar dos cenários de Caos Cruiser também utilizando um carrossel de imagens com um texto que possui as seguintes informações:
 - Nome do cenário;
 - Descrição do cenário e suas fases;
