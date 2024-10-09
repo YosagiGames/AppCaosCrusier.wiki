@@ -10,7 +10,7 @@ A aplicação mobile de Caos Crusier é um app informativo que irá conter as ma
 ### Protótipo
 - <a href="https://github.com/YosagiGames/AppCaosCruiser/wiki/Prot%C3%B3tipo"> Prototipação do App </a>
 
-## Desenvolvimento
+### Desenvolvimento
 - <a href="https://github.com/YosagiGames/AppCaosCruiser/wiki/Desenvolvimento"> Desenvolvimento do App </a>
 
 ### Widgets
