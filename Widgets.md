@@ -14,3 +14,5 @@ Este widget guarda uma sequência de texto simples com uma estilização única,
 Este widget 
 
 ### Icon
+
+### Single Child Scroll View
