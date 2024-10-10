@@ -8,11 +8,12 @@ Este widget fica na parte superior da tela e pode ser manipulado de diversas for
 Este widget fica na parte inferior da tela e possui vários parâmetros para que fique da melhor forma na aplicação, além de ser responsável pela navegação. Nesta aplicação, a BottomNavigationBar é o principal meio de navegação pelas telas, possuindo o nome e ícone referente à tela que irá direcionar e um gradiente azul de baixo para cima. 
 
 ### Text
-Este widget guarda uma sequência de texto simples com uma estilização única, a qual pode ser feita com a propriedade "style", mas podendo misturar usando Text.rich e TextSpan. O widget será usado por todo o aplicativo e conterá tanto textos estáticos quanto textos originados de um objeto.
+Este widget guarda uma sequência de texto simples com uma estilização única, a qual pode ser feita com a propriedade "style". O widget será usado por todo o aplicativo e conterá tanto textos estáticos quanto textos originados de um objeto.
 
 ### Image
-Este widget 
+Este widget exibe imagens, sejam elas da internet usando URL ou imagens locais. No aplicativo, este widget carregará imagens locais e estará presente no aplicativo todo.
 
 ### Icon
+É um widget gráfico que exibe ícones que pré-definidos dentro do armazenamento do Flutter. Na aplicação, este widget está presente na maioria das telas 
 
 ### Single Child Scroll View
