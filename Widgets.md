@@ -10,12 +10,19 @@ Parâmetros utilizados:
 appBar: AppBar(
   title: //texto que aparece
   centerTitle: //centraliza o texto
-  flexibleSpace //usado para fazer o gradiente
+  flexibleSpace: //usado para fazer o gradiente
 ),
 ```
 
 ### BottomNavigationBar
 Este widget fica na parte inferior da tela e possui vários parâmetros para que fique da melhor forma na aplicação, além de ser responsável pela navegação. Nesta aplicação, a BottomNavigationBar é o principal meio de navegação pelas telas, possuindo o nome e ícone referente à tela que irá direcionar e um gradiente azul de baixo para cima. 
+
+Parâmetros usados:
+```
+bottomNavigationBar: Stack(
+  
+),
+```
 
 ### Text
 Este widget guarda uma sequência de texto simples com uma estilização única, a qual pode ser feita com a propriedade "style". O widget será usado por todo o aplicativo e conterá tanto textos estáticos quanto textos originados de um objeto.
