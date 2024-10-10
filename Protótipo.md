@@ -18,11 +18,23 @@ Para a prototipação, foi pensado como seria a disposição de informações do
 - Quantidade de imagens a serem usadas desejada. <br>
 
 ### Home
-![home](https://github.com/user-attachments/assets/e7e2ab14-51bf-435e-89d2-d92c6f831f12) <br>
+#### Protótipo desenhado
+![protótipo da home desenhado](https://github.com/user-attachments/assets/e7e2ab14-51bf-435e-89d2-d92c6f831f12)
+
+#### Protótipo no Figma
+![protótipo da home no figma](https://github.com/user-attachments/assets/3b840e0e-947e-4c7f-ab2a-c5e535fea699)
+
+#### Explicação
 A tela "Home" será a tela inicial do aplicativo introduzindo Caos Cruiser usando a sua capa de comercialização juntamente de sua sinopse.
 
 ### Sobre o jogo
-![sobre o jogo](https://github.com/user-attachments/assets/61211f6c-1811-4088-bbee-b49ad5b23827) <br>
+#### Protótipo desenhado
+![protótipo da tela sobre o jogo desenhado](https://github.com/user-attachments/assets/61211f6c-1811-4088-bbee-b49ad5b23827)
+
+#### Protótipo no Figma
+![protótipo da tela sobre o jogo no figma](https://github.com/user-attachments/assets/6612e309-2e93-4617-928b-a338d67115f5)
+
+#### Explicação
 A tela "Sobre o jogo" será a segunda tela do aplicativo, que fará uma introdução mais aprofundada de Caos Cruiser, na qual terá uma imagem do jogo e um texto detalhado que irá conter as seguintes informações:
 - Contexto;
 - Características gerais;
@@ -31,15 +43,33 @@ A tela "Sobre o jogo" será a segunda tela do aplicativo, que fará uma introdu�
 - O porquê de estarmos fazendo Caos Cruiser.
 
 ### História
-![história](https://github.com/user-attachments/assets/7d241bf7-e35a-4e0f-aa04-213ed9dfc4eb) <br>
+#### Protótipo desenhado
+![protótipo da tela da história desenhado](https://github.com/user-attachments/assets/7d241bf7-e35a-4e0f-aa04-213ed9dfc4eb) <br>
+
+#### Protótipo no Figma
+
+
+#### Explicação
 
 
 ### Arte
-![arte](https://github.com/user-attachments/assets/60043bce-41df-402e-92c4-7b13d360d5c9) <br>
+#### Protótipo desenhado
+![protótipo da tela da arte desenhado](https://github.com/user-attachments/assets/60043bce-41df-402e-92c4-7b13d360d5c9) <br>
+
+#### Protótipo no Figma
+
+
+#### Explicação
 
 
 ### Carros
-![carros](https://github.com/user-attachments/assets/da63f375-b3c1-4925-9263-30b558b69cfb) <br>
+#### Protótipo desenhado
+![protótipo das telas dos carros desenhado](https://github.com/user-attachments/assets/da63f375-b3c1-4925-9263-30b558b69cfb)
+
+#### Protótipo no Figma
+
+
+#### Explicação
 A tela "Personagens" será uma página que irá falar sobre as personagens de Caos Cruiser (as quais são os carros) usando um carrossel de imagens com um texto descritivo que contém as informações a seguir:
 - Nome do carro;
 - Nome do/a piloto;
@@ -47,7 +77,13 @@ A tela "Personagens" será uma página que irá falar sobre as personagens de Ca
 - Habilidades.
 
 ### Cenários
-![cenarios](https://github.com/user-attachments/assets/7457d479-def9-44f9-b1c6-8233eb6f5400) <br>
+#### Protótipo desenhado
+![protótipo das telas de cenários desenhado](https://github.com/user-attachments/assets/7457d479-def9-44f9-b1c6-8233eb6f5400)
+
+#### Protótipo no Figma
+
+
+#### Explicação
 Por fim, a tela "Cenários" irá tratar dos cenários de Caos Cruiser também utilizando um carrossel de imagens com um texto que possui as seguintes informações:
 - Nome do cenário;
 - Descrição do cenário e suas fases;
