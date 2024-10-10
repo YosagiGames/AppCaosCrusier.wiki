@@ -47,7 +47,7 @@ A tela "Sobre o jogo" será a segunda tela do aplicativo, que fará uma introdu�
 ![protótipo da tela da história desenhado](https://github.com/user-attachments/assets/7d241bf7-e35a-4e0f-aa04-213ed9dfc4eb) <br>
 
 #### Protótipo no Figma
-
+![protótipo da tela da história no figma](https://github.com/user-attachments/assets/45dafba5-27d2-4f01-bf10-5fe9b8ce0029)
 
 #### Explicação
 
@@ -57,7 +57,7 @@ A tela "Sobre o jogo" será a segunda tela do aplicativo, que fará uma introdu�
 ![protótipo da tela da arte desenhado](https://github.com/user-attachments/assets/60043bce-41df-402e-92c4-7b13d360d5c9) <br>
 
 #### Protótipo no Figma
-
+![protótipo da tela da arte no figma](https://github.com/user-attachments/assets/28bcfa96-20c8-4a98-832f-b8b2e01f77a3)
 
 #### Explicação
 
@@ -67,7 +67,8 @@ A tela "Sobre o jogo" será a segunda tela do aplicativo, que fará uma introdu�
 ![protótipo das telas dos carros desenhado](https://github.com/user-attachments/assets/da63f375-b3c1-4925-9263-30b558b69cfb)
 
 #### Protótipo no Figma
-
+![protótipo da tela 1 dos carros no figma](https://github.com/user-attachments/assets/7d7c05d4-4496-4980-8de7-4c74b2808e46)
+![protótipo da tela 2 dos carros no figma](https://github.com/user-attachments/assets/0d4b921d-808a-42ea-a2b8-73fec64142e7)
 
 #### Explicação
 A tela "Personagens" será uma página que irá falar sobre as personagens de Caos Cruiser (as quais são os carros) usando um carrossel de imagens com um texto descritivo que contém as informações a seguir:
@@ -81,7 +82,8 @@ A tela "Personagens" será uma página que irá falar sobre as personagens de Ca
 ![protótipo das telas de cenários desenhado](https://github.com/user-attachments/assets/7457d479-def9-44f9-b1c6-8233eb6f5400)
 
 #### Protótipo no Figma
-
+![protótipo da tela 1 dos cenários no figma](https://github.com/user-attachments/assets/13a14485-4edf-43ca-86ee-e689807c6748)
+![protótipo da tela 2 dos cenários no figma](https://github.com/user-attachments/assets/c7f4ab09-8e32-41e8-8ee2-b12213291c5a)
 
 #### Explicação
 Por fim, a tela "Cenários" irá tratar dos cenários de Caos Cruiser também utilizando um carrossel de imagens com um texto que possui as seguintes informações:
