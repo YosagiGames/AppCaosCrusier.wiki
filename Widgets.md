@@ -18,3 +18,5 @@ Este widget exibe imagens, sejam elas da internet usando URL ou imagens locais. 
 
 ### SingleChildScrollView
 É uma caixa única que permite o usuário rolar a tela para ver todo o conteúdo dentro do widget. No aplicativo, a SingleChildScrollView será usada nas telas "Sobre o jogo", "História" e "Arte", as páginas que tem mais informações.
+
+### ListView
