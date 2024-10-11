@@ -20,4 +20,4 @@ A aplicação mobile de Caos Crusier é um app informativo que irá conter as ma
 <a href="https://github.com/YosagiGames/AppCaosCruiser/wiki/Widgets"> Widgets </a>
 
 ## Links externos
-<a href="https://www.figma.com/design/ijJD3BGB6cjX9yy0TPGd63/Caos-Cruiser-App?node-id=0-1&t=E48Jm21ChwONgqTl-1"> Link do protótipo no Figma </a>
+- <a href="https://www.figma.com/design/ijJD3BGB6cjX9yy0TPGd63/Caos-Cruiser-App?node-id=0-1&t=E48Jm21ChwONgqTl-1"> Link do protótipo no Figma </a>
