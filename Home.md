@@ -1,3 +1,4 @@
+## Resumo
 Este projeto é parte da elaboração do Trabalho de Conclusão de Curso (TCC) do curso se Programação de Jogos Digitais e conta com a elaboração da aplicação mobile de Caos Crusier, jogo do nosso TCC. O aplicativo será programado na linguagem Dart, utilizando o Flutter.
 
 ## Objetivo
