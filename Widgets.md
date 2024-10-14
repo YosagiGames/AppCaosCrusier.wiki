@@ -4,23 +4,55 @@ Nesta página terão os widgets utilizados no aplicativo e as formas nas quais e
 ### AppBar
 Este widget fica na parte superior da tela e pode ser manipulado de diversas formas para que fique da forma desejada. No aplicativo, a App Bar é estática nas páginas principais, tendo o nome do jogo na cor dourada e um gradiente azul de cima para baixo.
 
-Parâmetros utilizados:
+Parâmetros utilizados no aplicativo:
 
 ```
 appBar: AppBar(
-  title: //texto que aparece
-  centerTitle: //centraliza o texto
-  flexibleSpace: //usado para fazer o gradiente
+  title: // texto que aparece
+  centerTitle: // centraliza o texto
+  flexibleSpace: Container( // usado para fazer o gradiente
+    decoration: const BoxDecoration(
+      gradient: LinearGradient(
+        begin: // define o início do gradietne
+        end: // define o fim do gradiente
+        colors: [
+          // define as cores do gradiente
+        ],
+      ),
+    ),
+  ),
 ),
 ```
 
 ### BottomNavigationBar
 Este widget fica na parte inferior da tela e possui vários parâmetros para que fique da melhor forma na aplicação, além de ser responsável pela navegação. Nesta aplicação, a BottomNavigationBar é o principal meio de navegação pelas telas, possuindo o nome e ícone referente à tela que irá direcionar e um gradiente azul de baixo para cima. 
 
-Parâmetros usados:
+Parâmetros usados no aplicativo:
+
 ```
-bottomNavigationBar: Stack(
-  
+bottomNavigationBar: Stack( // faz com que a BottomNavigationBar possa ter o fundo como gradiente e que os itens apareçam na frente
+  children: [
+    Container(
+            // mesmos parâmetros que os da AppBar
+            ),
+            height: // define altura do container para ser a mesma da BottomNavigationBar
+          ),
+    BottomNavigationBar(
+      backgroundColor: // define a cor de fundo 
+      elevation: // define a elevação
+      type: // define o tipo da BottomNavigationBar
+      fixedColor: // define a cor do item selecionado
+      unselectedItemColor: // define a cor dos itens não selecionados
+      currentIndex: // define o index/opçao atual
+      onTap: (){} // define qual ação será feita quando clicar no item
+      items: const [ // itens da BottomNavigationBar
+        BottomNavigationBarItem(
+          icon: // define o ícone
+          label: // define a "etiqueta"/o nome do item
+        ),
+      ], 
+    ),
+  ]
 ),
 ```
 
