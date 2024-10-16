@@ -29,6 +29,9 @@ Caso queira ver o protótipo: <a href="https://www.figma.com/design/ijJD3BGB6cjX
 #### Explicação
 A tela "Home" será a tela inicial do aplicativo introduzindo Caos Cruiser usando a sua capa de comercialização juntamente de sua sinopse.
 
+#### Widgets a serem usados
+
+
 ### Sobre o jogo
 #### Protótipo desenhado
 ![protótipo da tela sobre o jogo desenhado](https://github.com/user-attachments/assets/61211f6c-1811-4088-bbee-b49ad5b23827)
@@ -44,6 +47,9 @@ A tela "Sobre o jogo" será a segunda tela do aplicativo, que fará uma introdu�
 - A temática do jogo;
 - O porquê de estarmos fazendo Caos Cruiser.
 
+#### Widgets a serem usados
+
+
 ### História
 #### Protótipo desenhado
 ![protótipo da tela da história desenhado](https://github.com/user-attachments/assets/7d241bf7-e35a-4e0f-aa04-213ed9dfc4eb) <br>
@@ -54,6 +60,9 @@ A tela "Sobre o jogo" será a segunda tela do aplicativo, que fará uma introdu�
 #### Explicação
 A tela “História” será a terceira página do aplicativo e seu conteúdo será sobre a história de Caos Crusier. Também sendo uma página simples, irá conter imagens que mostrarão o que está sendo falado nos textos, estes que irão detalhar a história do jogo.
 
+#### Widgets a serem usados
+
+
 ### Arte
 #### Protótipo desenhado
 ![protótipo da tela da arte desenhado](https://github.com/user-attachments/assets/60043bce-41df-402e-92c4-7b13d360d5c9) <br>
@@ -62,6 +71,9 @@ A tela “História” será a terceira página do aplicativo e seu conteúdo se
 ![protótipo da tela da arte no figma](https://github.com/user-attachments/assets/28bcfa96-20c8-4a98-832f-b8b2e01f77a3)
 
 #### Explicação
+A tela “Arte” será uma tela simples, porém detalhada, contendo várias imagens e textos explicando detalhes sobre a arte de Caos Cruiser, ela será a fonte de informações sobre o âmbito artístico.
+
+#### Widgets a serem usados
 
 
 ### Carros
@@ -79,6 +91,9 @@ A tela "Personagens" será uma página que irá falar sobre as personagens de Ca
 - Estética;
 - Habilidades.
 
+#### Widgets a serem usados
+
+
 ### Cenários
 #### Protótipo desenhado
 ![protótipo das telas de cenários desenhado](https://github.com/user-attachments/assets/7457d479-def9-44f9-b1c6-8233eb6f5400)
@@ -93,3 +108,6 @@ Por fim, a tela "Cenários" irá tratar dos cenários de Caos Cruiser também ut
 - Descrição do cenário e suas fases;
 - Estética;
 - Diferenciais.
+
+#### Widgets a serem usados
+
