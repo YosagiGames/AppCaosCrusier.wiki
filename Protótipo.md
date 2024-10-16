@@ -52,7 +52,7 @@ A tela "Sobre o jogo" será a segunda tela do aplicativo, que fará uma introdu�
 ![protótipo da tela da história no figma](https://github.com/user-attachments/assets/45dafba5-27d2-4f01-bf10-5fe9b8ce0029)
 
 #### Explicação
-
+A tela “História” será a terceira página do aplicativo e seu conteúdo será sobre a história de Caos Crusier. Também sendo uma página simples, irá conter imagens que mostrarão o que está sendo falado nos textos, estes que irão detalhar a história do jogo.
 
 ### Arte
 #### Protótipo desenhado
