@@ -8,13 +8,13 @@ Parâmetros utilizados no aplicativo:
 
 ```
 appBar: AppBar(
-  title: // texto que aparece
-  centerTitle: // centraliza o texto
+  title: , // texto que aparece
+  centerTitle: , // centraliza o texto
   flexibleSpace: Container( // usado para fazer o gradiente
     decoration: const BoxDecoration(
       gradient: LinearGradient(
-        begin: // define o início do gradietne
-        end: // define o fim do gradiente
+        begin: , // define o início do gradietne
+        end: , // define o fim do gradiente
         colors: [
           // define as cores do gradiente
         ],
@@ -38,13 +38,13 @@ bottomNavigationBar: Stack( // faz com que a BottomNavigationBar possa ter o fun
             height: // define altura do container para ser a mesma da BottomNavigationBar
           ),
     BottomNavigationBar(
-      backgroundColor: // define a cor de fundo 
-      elevation: // define a elevação
-      type: // define o tipo da BottomNavigationBar
-      fixedColor: // define a cor do item selecionado
-      unselectedItemColor: // define a cor dos itens não selecionados
-      currentIndex: // define o index/opçao atual
-      onTap: (){} // define qual ação será feita quando clicar no item
+      backgroundColor: , // define a cor de fundo 
+      elevation: , // define a elevação
+      type: , // define o tipo da BottomNavigationBar
+      fixedColor: , // define a cor do item selecionado
+      unselectedItemColor: , // define a cor dos itens não selecionados
+      currentIndex: , // define o index/opçao atual
+      onTap: (){}, // define qual ação será feita quando clicar no item
       items: const [ // itens da BottomNavigationBar
         BottomNavigationBarItem(
           icon: // define o ícone
@@ -59,11 +59,33 @@ bottomNavigationBar: Stack( // faz com que a BottomNavigationBar possa ter o fun
 ### Text
 Este widget guarda uma sequência de texto simples com uma estilização única, a qual pode ser feita com a propriedade "style". O widget será usado por todo o aplicativo e conterá tanto textos estáticos quanto textos originados de um objeto.
 
+```
+Text(
+  '',
+  textAlign: , // define o alinhamento do texto
+  style: TextStyle( // estiliza o texto
+    fontFamily: , // define a fonte do texto
+    fontSize: , // define o tamanho do texto
+    color: , // define a cor do texto
+  ),
+),
+```
+
 ### Image
 Este widget exibe imagens, sejam elas da internet usando URL ou imagens locais. No aplicativo, este widget carregará imagens locais e estará presente no aplicativo todo.
 
+```
+Image.asset(
+  '', // caminho do local da imagem
+  width: , // define a largura
+  height: , // define a altura da imagem
+),
+```
+
 ### Icon
 É um widget gráfico que exibe ícones que pré-definidos dentro do armazenamento do Flutter. Na aplicação, este widget está presente na BottomNavigationBar e na AppBar das telas secundárias.
+
+
 
 ### SingleChildScrollView
 É uma caixa única que permite o usuário rolar a tela para ver todo o conteúdo dentro do widget. No aplicativo, a SingleChildScrollView será usada nas telas "Sobre o jogo", "História" e "Arte", as páginas que tem mais informações.
