@@ -85,7 +85,12 @@ Image.asset(
 ### Icon
 É um widget gráfico que exibe ícones que pré-definidos dentro do armazenamento do Flutter. Na aplicação, este widget está presente na BottomNavigationBar e na AppBar das telas secundárias.
 
-
+```
+Icon(
+  Icons., // define qual vai ser o ícone exibido
+  color: // define a cor do ícone
+)
+```
 
 ### SingleChildScrollView
 É uma caixa única que permite o usuário rolar a tela para ver todo o conteúdo dentro do widget. No aplicativo, a SingleChildScrollView será usada nas telas "Sobre o jogo", "História" e "Arte", as páginas que tem mais informações.
