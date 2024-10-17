@@ -1,15 +1,19 @@
-## Resumo da página
+# FInalidade da página
+
 Esta página tem o intuito de apresentar todo o desenvolvimento do aplicativo informativo mobile de Caos Crusier.
 
-## Detalhamento do desenvolvimento
+# Detalhamento do desenvolvimento
+
 Inicialmente, foi criado o aplicativo usando o Visual Studio Code e a extensão Flutter (que utiliza a linguagem de programação Dart) com uma única página. O método de navegação foi decidido logo no começo, o qual é pela BottomNavigationBar, assim como diversos detalhes visuais da aplicação e onde cada informação iria ficar. (Para ver mais, leia <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Prot%C3%B3tipo"> Protótipo </a>)
 
-### Main
+## Main
+
 A Main é a página principal do aplicativo, ela comporta uma AppBar, uma BottomNavigationBar e um IndexedStack. 
 
-#### AppBar
+### AppBar
 
-#### BottomNavigationBar
+### BottomNavigationBar
+
 A BottomNavigationBar é o principal método de navegação da aplicação, ele que leva para quase todas as telas do aplicativo. Ela é feita com um Stack para que ela tenha uma cor de fundo gradiente (o qual é da cor azul) e que os itens da BottomNavigationBar fiquem por cima.
 
 ```
@@ -82,7 +86,7 @@ BottomNavigationBar(
 ),
 ```
 
-#### IndexedStack
+### IndexedStack
 O IndexedStack faz parte do corpo da aplicação, onde o index é ligado a BottomNavigationBar e exibe as informações da página selecionada.
 
 ```
@@ -99,19 +103,19 @@ body: IndexedStack(
 )
 ```
 
-### HomePag
+## HomePag
 
 
-### GamePag
+## GamePag
 
 
-### ArtePag
+## ArtePag
 
 
-### CarSelectPag e CarroPag
+## CarSelectPag e CarroPag
 
 
-### CenarioSelectPag e CenarioPag
+## CenarioSelectPag e CenarioPag
 
 
-## Vídeo da navegação
+# Vídeo da navegação
