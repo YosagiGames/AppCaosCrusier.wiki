@@ -21,7 +21,7 @@ Para a prototipação, foi pensado como seria a disposição de informações do
 - Quais informações serão usadas;
 - Quantidade de imagens a serem usadas desejada. <br>
 
-Caso queira ver o protótipo: <a href="https://www.figma.com/design/ijJD3BGB6cjX9yy0TPGd63/Caos-Cruiser-App?node-id=0-1&t=E48Jm21ChwONgqTl-1"> Figma </a>
+_Caso queira ver mais do protótipo, confira <a href="https://www.figma.com/design/ijJD3BGB6cjX9yy0TPGd63/Caos-Cruiser-App?node-id=0-1&t=E48Jm21ChwONgqTl-1"> Figma </a>_
 
 ## Home
 
