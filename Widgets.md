@@ -13,7 +13,7 @@ appBar: AppBar(
   flexibleSpace: Container( // usado para fazer o gradiente
     decoration: const BoxDecoration(
       gradient: LinearGradient(
-        begin: , // define o início do gradietne
+        begin: , // define o início do gradiente
         end: , // define o fim do gradiente
         colors: [
           // define as cores do gradiente
