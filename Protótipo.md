@@ -21,17 +21,13 @@ Para a prototipação, foi pensado como seria a disposição de informações do
 - Quais informações serão usadas;
 - Quantidade de imagens a serem usadas desejada. <br>
 
-_Caso queira ver mais do protótipo, confira <a href="https://www.figma.com/design/ijJD3BGB6cjX9yy0TPGd63/Caos-Cruiser-App?node-id=0-1&t=E48Jm21ChwONgqTl-1"> Figma </a>_
+_Caso queira ver mais do protótipo, confira <a href="https://www.canva.com/design/DAGUS0-HrpM/wBe-VVEE69slBMRDo9YjbQ/edit?utm_content=DAGUS0-HrpM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"> Canva </a>_
 
 ## Home
 
-### Protótipo desenhado
+### Protótipo
 
-![protótipo da home desenhado](https://github.com/user-attachments/assets/e7e2ab14-51bf-435e-89d2-d92c6f831f12)
 
-### Protótipo no Figma
-
-![protótipo da home no figma](https://github.com/user-attachments/assets/3b840e0e-947e-4c7f-ab2a-c5e535fea699)
 
 ### Explicação
 
@@ -43,13 +39,9 @@ Os widgets que serão usados nesta tela são: Text e Image.
 
 ## Sobre o jogo
 
-### Protótipo desenhado
+### Protótipo
 
-![protótipo da tela sobre o jogo desenhado](https://github.com/user-attachments/assets/61211f6c-1811-4088-bbee-b49ad5b23827)
 
-### Protótipo no Figma
-
-![protótipo da tela sobre o jogo no figma](https://github.com/user-attachments/assets/6612e309-2e93-4617-928b-a338d67115f5)
 
 ### Explicação
 
@@ -66,13 +58,9 @@ Já os widgets usados nesta tela serão: Text, Image e SingleChildScrollView.
 
 ## História
 
-### Protótipo desenhado
+### Protótipo
 
-![protótipo da tela da história desenhado](https://github.com/user-attachments/assets/7d241bf7-e35a-4e0f-aa04-213ed9dfc4eb) <br>
 
-### Protótipo no Figma
-
-![protótipo da tela da história no figma](https://github.com/user-attachments/assets/45dafba5-27d2-4f01-bf10-5fe9b8ce0029)
 
 ### Explicação
 
@@ -82,15 +70,9 @@ A tela “História” será a terceira página do aplicativo e seu conteúdo se
 
 Os widgets que estarão presentes nesta tela são: Text, Image e SingleChildScrollView.
 
-## Arte
+### Protótipo
 
-### Protótipo desenhado
 
-![protótipo da tela da arte desenhado](https://github.com/user-attachments/assets/60043bce-41df-402e-92c4-7b13d360d5c9) <br>
-
-### Protótipo no Figma
-
-![protótipo da tela da arte no figma](https://github.com/user-attachments/assets/28bcfa96-20c8-4a98-832f-b8b2e01f77a3)
 
 ### Explicação
 
@@ -102,14 +84,9 @@ Os widgets usados nesta tela serão: Text, Image e SingleChildScrollView.
 
 ## Carros
 
-### Protótipo desenhado
+### Protótipo
 
-![protótipo das telas dos carros desenhado](https://github.com/user-attachments/assets/da63f375-b3c1-4925-9263-30b558b69cfb)
 
-### Protótipo no Figma
-
-![protótipo da tela 1 dos carros no figma](https://github.com/user-attachments/assets/7d7c05d4-4496-4980-8de7-4c74b2808e46)
-![protótipo da tela 2 dos carros no figma](https://github.com/user-attachments/assets/0d4b921d-808a-42ea-a2b8-73fec64142e7)
 
 ### Explicação
 
@@ -121,15 +98,9 @@ Os widgets a serem usados nesta tela são: Text, Image, ElevatedButton, SingleCh
 
 ## Cenários
 
-### Protótipo desenhado
+### Protótipo
 
-![protótipo das telas de cenários desenhado](https://github.com/user-attachments/assets/7457d479-def9-44f9-b1c6-8233eb6f5400)
 
-### Protótipo no Figma
-
-![protótipo da tela 1 dos cenários no figma](https://github.com/user-attachments/assets/13a14485-4edf-43ca-86ee-e689807c6748)
-
-![protótipo da tela 2 dos cenários no figma](https://github.com/user-attachments/assets/c7f4ab09-8e32-41e8-8ee2-b12213291c5a)
 
 ### Explicação
 
