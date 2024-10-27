@@ -72,6 +72,10 @@ bottomNavigationBar: Stack( // faz com que a BottomNavigationBar possa ter o fun
 ),
 ```
 
+## ElevatedButton
+
+
+
 ## Image
 
 Este widget exibe imagens, sejam elas da internet usando URL ou imagens locais. No aplicativo, este widget carregará imagens locais e estará presente no aplicativo todo.
