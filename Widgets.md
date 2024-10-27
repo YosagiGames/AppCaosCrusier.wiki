@@ -6,14 +6,14 @@ Nesta página terão os widgets utilizados no aplicativo e as formas nas quais e
 
 ## Lista de Widgets Usados no Aplicativo
 
-- <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Widgets#appbar"> AppBar </a>
-- BottomnavigationBar
-- ElevatedButton
-- IconButton
-- Image
-- ListView
-- SingleChildScrollView
-- Text
+- <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Widgets#appbar"> AppBar; </a>
+- <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Widgets#bottomnavigationbar"> BottomNavigationBar; </a>
+- <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Widgets#elevatedbutton"> ElevatedButton; </a>
+- <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Widgets#iconbutton"> IconButton; </a>
+- <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Widgets#image"> Image; </a>
+- <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Widgets#listview"> ListView; </a>
+- <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Widgets#singlechildscrollview"> SingleChildScrollView; </a>
+- <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Widgets#text"> Text. </a>
 
 ## AppBar
 
