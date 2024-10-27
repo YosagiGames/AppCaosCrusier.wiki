@@ -76,6 +76,17 @@ bottomNavigationBar: Stack( // faz com que a BottomNavigationBar possa ter o fun
 
 
 
+## Icon
+
+É um widget gráfico que exibe ícones que pré-definidos dentro do armazenamento do Flutter. Na aplicação, este widget está presente na BottomNavigationBar e na AppBar das telas secundárias.
+
+```
+Icon(
+  Icons., // define qual vai ser o ícone exibido
+  color: // define a cor do ícone
+)
+```
+
 ## Image
 
 Este widget exibe imagens, sejam elas da internet usando URL ou imagens locais. No aplicativo, este widget carregará imagens locais e estará presente no aplicativo todo.
@@ -86,17 +97,6 @@ Image.asset(
   width: , // define a largura
   height: , // define a altura da imagem
 ),
-```
-
-## Icon
-
-É um widget gráfico que exibe ícones que pré-definidos dentro do armazenamento do Flutter. Na aplicação, este widget está presente na BottomNavigationBar e na AppBar das telas secundárias.
-
-```
-Icon(
-  Icons., // define qual vai ser o ícone exibido
-  color: // define a cor do ícone
-)
 ```
 
 ## ListView
