@@ -1,3 +1,5 @@
+**_Página sujeita a alterações._**
+
 # Finalidade da Página
 
 Nesta página se encontrão todas as explicações e imagens do aplicativo de Caos Cruiser.
@@ -46,12 +48,7 @@ Os widgets que serão usados nesta tela são: Text e Image.
 
 ### Explicação
 
-A tela "Sobre o jogo" será a segunda tela do aplicativo, que fará uma introdução mais aprofundada de Caos Cruiser, na qual terá uma imagem do jogo e um texto detalhado que irá conter as seguintes informações:
-- Contexto;
-- Características gerais;
-- Objetivo do jogo;
-- A temática do jogo;
-- O porquê de estarmos fazendo Caos Cruiser.
+
 
 ### Widgets a serem usados
 
@@ -91,7 +88,7 @@ Os widgets usados nesta tela serão: Text, Image e SingleChildScrollView.
 
 ### Explicação
 
-A tela “Carros” terá o mesmo funcionamento e padrão de cores que a tela de cenários. As imagens no carrossel de imagens serão vários ângulos do carro e uma imagem de seu piloto e as informações serão: nome do carro, nome do piloto, a nacionalidade do piloto e as habilidades do carro.
+
 
 ### Widgets a serem usados
 
@@ -105,7 +102,7 @@ Os widgets a serem usados nesta tela são: Text, Image, ElevatedButton, SingleCh
 
 ### Explicação
 
-Por fim, a tela “Cenários” terá uma lista com todos os cenários de Caos Crusier e quando o usuário clicar em um dos componentes da lista, uma página abrirá com um carrossel de imagens com visões de vários ângulos do cenário e as informações do cenário escolhido como: nome, estética e desafios.
+
 
 ### Widgets a serem usados
 
