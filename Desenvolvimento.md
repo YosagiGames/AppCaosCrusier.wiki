@@ -42,11 +42,10 @@ bottomNavigationBar: Stack(
     Container( // container customizado para ser do tamanho da BottomNavigationBar e dar o efeito gradiente
       decoration: const BoxDecoration(
         gradient: LinearGradient(
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
+          begin: // define o início do gradiente
+          end: // define o fim do gradiente
           colors: [
-            Color.fromARGB(255, 15, 66, 107),
-            Color.fromARGB(255, 0, 20, 49),
+            // define as cores do gradiente
           ],
         ),
       ),
@@ -79,28 +78,8 @@ BottomNavigationBar(
   },
   items: const [ // itens da BottomNavigationBar
     BottomNavigationBarItem(
-      icon: Icon(Icons.home_rounded),
-      label: 'Home',
-    ),
-    BottomNavigationBarItem(
-      icon: Icon(Icons.sports_esports),
-      label: 'Sobre o jogo'
-    ),
-    BottomNavigationBarItem(
-      icon: Icon(Icons.auto_stories),
-      label: 'História'
-    ),
-    BottomNavigationBarItem(
-                icon: Icon(Icons.brush_rounded),
-                label: 'Arte'
-    ),
-    BottomNavigationBarItem(
-                icon: Icon(Icons.sports_motorsports),
-                label: 'Personagens'
-    ),
-    BottomNavigationBarItem(
-                icon: Icon(Icons.image_rounded),
-                label: 'Cenários'
+      icon: // define o ícone da página na bottomnavigationbar
+      label: // exibe o nome da página
     ),
   ], 
 ),
