@@ -6,14 +6,7 @@ Nesta página se encontrão todas as explicações e imagens do aplicativo de Ca
 
 # Widgets a Serem Usados
 
-- AppBar;
-- BottomNavigationBar;
-- ElevatedButton;
-- IconButton;
-- Image;
-- ListView;
-- SingleChildScrollView;
-- Text.
+
 
 _Para ver mais sobre como os widgets serão implementados na aplicação, confira <a href="https://github.com/YosagiGames/AppCaosCruiser/wiki/Widgets"> Widgets do App </a>._
 
@@ -26,87 +19,9 @@ Para a prototipação, foi pensado como seria a disposição de informações do
 
 _Caso queira ver mais do protótipo, confira <a href="https://www.canva.com/design/DAGUS0-HrpM/wBe-VVEE69slBMRDo9YjbQ/edit?utm_content=DAGUS0-HrpM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"> Canva </a>_
 
-## Home
-
-### Protótipo
+## Telas
 
 
-
-### Explicação
-
-A tela "Home" será a tela inicial do aplicativo introduzindo Caos Cruiser usando a sua capa de comercialização juntamente de sua sinopse.
-
-### Widgets a serem usados
-
-Os widgets que serão usados nesta tela são: Text e Image.
-
-## Sobre o jogo
-
-### Protótipo
-
-
-
-### Explicação
-
-
-
-### Widgets a serem usados
-
-Já os widgets usados nesta tela serão: Text, Image e SingleChildScrollView.
-
-## História
-
-### Protótipo
-
-
-
-### Explicação
-
-A tela “História” será a terceira página do aplicativo e seu conteúdo será sobre a história de Caos Crusier. Também sendo uma página simples, irá conter imagens que mostrarão o que está sendo falado nos textos, estes que irão detalhar a história do jogo.
-
-### Widgets a serem usados
-
-Os widgets que estarão presentes nesta tela são: Text, Image e SingleChildScrollView.
-
-### Protótipo
-
-
-
-### Explicação
-
-A tela “Arte” será uma tela simples, porém detalhada, contendo várias imagens e textos explicando detalhes sobre a arte de Caos Cruiser, ela será a fonte de informações sobre o âmbito artístico.
-
-### Widgets a serem usados
-
-Os widgets usados nesta tela serão: Text, Image e SingleChildScrollView.
-
-## Carros
-
-### Protótipo
-
-
-
-### Explicação
-
-
-
-### Widgets a serem usados
-
-Os widgets a serem usados nesta tela são: Text, Image, ElevatedButton, SingleChildScrollView e ListView.
-
-## Cenários
-
-### Protótipo
-
-
-
-### Explicação
-
-
-
-### Widgets a serem usados
-
-Os widgets a serem usados nesta tela são: Text, Image, ElevatedButton, SingleChildScrollView e ListView.
 
 ## Escolha de cores
 
