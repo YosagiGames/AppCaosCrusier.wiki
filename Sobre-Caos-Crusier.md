@@ -6,7 +6,7 @@ _Para saber mais, confira <a href="https://github.com/YosagiGames/CaosCruiser"> 
 
 # Introdução ao jogo
 
-Caos Crusier é um jogo de corrida 3d desenvolvido para o TCC do curso técnico de Programação de Jogos Digitais pela empresa  
+Caos Crusier é um jogo de corrida 3d desenvolvido para o TCC do curso técnico de Programação de Jogos Digitais pela empresa Yosagi Games no qual o jogador percorre por uma das cinco pistas com um dos seis carros por um período de 24 horas (dentro do jogo) tentando ultrapassar seus inimigos e superar os desafios que cada um dos cenários possui.
 
 # Por que estamos fazendo Caos Crusier?
 
