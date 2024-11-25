@@ -176,11 +176,70 @@ SizedBox(
 ),
 ```
 
+### Outros Widgets
+
+Os widgets a seguir estão declarados dentro da classe Jogo
+
+```
+Widget construirTitulo({required String title}){
+  return Text(
+    title,
+    textAlign: TextAlign.center,
+    style: TextStyle(
+      fontFamily: 'Horizon',
+      fontSize: 20,
+      color: Color.fromARGB(255, 255, 187, 0),
+    ),
+  );
+}
+```
+
+```
+Widget construirTitleAppBar({required String title}){
+  return Text(
+    title,
+    style: TextStyle(
+      fontFamily: 'MonsterRacing',
+      fontSize: 25,
+      color: Color.fromARGB(255, 255, 187, 0),
+    ),
+  );
+}
+```
+
+```
+Widget construirTextoBotao({required String title}){
+  return Text(
+    title,
+    style: TextStyle(
+      fontFamily: 'AbeeZee',
+      fontSize: 15,
+      color: Color.fromARGB(255, 0, 0, 0),
+    ),
+  );
+}
+```
+
+```
+Widget construirIconButton({
+  required VoidCallback onPressed,
+  required Widget icon,
+}){
+  return IconButton(
+    onPressed: onPressed,
+    icon: icon,
+    color: Color.fromARGB(255, 255, 187, 0),
+  );
+}
+```
+
 ## GamePag
 
 
 
-### 
+### AppBar
+
+A AppBar nesta tela é usada da mesma forma que foi usada na 
 
 ## ArtePag
 
@@ -188,11 +247,15 @@ SizedBox(
 
 ### 
 
+
+
 ## CarSelectPag e CarroPag
 
 
 
 ### 
+
+
 
 ## CenarioSelectPag e CenarioPag
 
@@ -200,10 +263,14 @@ SizedBox(
 
 ### 
 
+
+
 ## DevsPag
 
 
 
 ### 
+
+
 
 # Vídeo da navegação
