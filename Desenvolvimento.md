@@ -87,27 +87,94 @@ A "Home" é a tela inicial (com índice 0 no IndexedStack da "Main") e ela compo
 
 ### AppBar
 
-
+```
+AppBar(
+  flexibleSpace: Container(
+    decoration: const BoxDecoration(
+      gradient: LinearGradient(
+        begin: Alignment.topCenter,
+        end: Alignment.bottomCenter,
+        colors: <Color>[
+          Color.fromARGB(255, 26, 0, 39), 
+          Color.fromARGB(255, 125, 0, 132),
+        ]
+      ),
+    ),
+  ), // cor de fundo da AppBar
+  title: Text(
+    caosCrusier.titulo.toUpperCase(),
+    style: TextStyle(
+      fontFamily: 'MonsterRacing',
+      color: Color.fromARGB(255, 255, 187, 0),
+    ),
+  ),
+  centerTitle: true,
+  leading: caosCrusier.construirIconButton(
+    icon: CircleAvatar(foregroundImage: AssetImage(caosCrusier.imgs[4]),),
+    onPressed: () => Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => const DevsPag(),
+        settings: RouteSettings(
+          arguments: caosCrusier,
+        ),
+      ),
+    ),
+  ),
+),
+```
 
 ### Container
 
-
+```
+Container(
+  decoration: const BoxDecoration(
+    gradient: LinearGradient(
+      begin: Alignment.topRight,
+      end: Alignment.bottomLeft,
+      colors: [
+        Color.fromARGB(255, 64, 4, 89),
+        Color.fromARGB(255, 14, 1, 55),
+      ],
+    )
+  ),
+)
+```
 
 ### Image
 
-
+```
+Image.asset(caosCrusier.capa, width: 400, height: 380,),
+```
 
 ### Text
 
-
+```
+Text(
+  caosCrusier.sinopse,
+  textAlign: TextAlign.justify,
+  style: TextStyle(
+    fontFamily: 'ABeeZee',
+    fontSize: 15,
+    color: Colors.white,
+  ),
+),
+```
 
 ### SizedBox
 
-
-
-### ElevatedButton
-
-
+```
+SizedBox(
+  height: 40,
+  child: ElevatedButton(
+    onPressed: () => navegacao(const GamePag()),
+    style: const ButtonStyle(
+      backgroundColor: WidgetStatePropertyAll(Color.fromARGB(255, 255, 187, 0))
+    ),
+    child: caosCrusier.construirTextoBotao(title: caosCrusier.textosPag[0])
+  ),
+),
+```
 
 ## GamePag
 
