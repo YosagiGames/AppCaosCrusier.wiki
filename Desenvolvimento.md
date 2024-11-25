@@ -8,29 +8,7 @@ Inicialmente, foi criado o aplicativo usando o Visual Studio Code e a extensão 
 
 ## Main
 
-A Main é a página principal do aplicativo, ela comporta uma AppBar, uma BottomNavigationBar e um IndexedStack.
-
-### AppBar
-
-A AppBar é um widget estético, que conta com o título do jogo e um gradiente ao fundo. 
-
-```
-appBar: AppBar(
-  flexibleSpace: Container( // container que guarda o gradiente
-    decoration: const BoxDecoration( // define o decoração do container
-      gradient: LinearGradient( // define o gradiente
-        begin: // define o início do gradiente
-        end: // define o fim do gradiente
-        colors: <Color>[
-          // define as cores do gradiente
-        ]
-      ),
-    ),
-  ), // cor de fundo da AppBar
-  title: // define o titulo da appbar,
-  centerTitle: true,
-),
-```
+A Main é a página principal do aplicativo, ela comporta uma BottomNavigationBar e um IndexedStack.
 
 ### BottomNavigationBar
 
@@ -86,7 +64,8 @@ BottomNavigationBar(
 ```
 
 ### IndexedStack
-O IndexedStack faz parte do corpo da aplicação, onde o index é ligado a BottomNavigationBar e exibe as informações da página selecionada.
+
+O IndexedStack faz parte do corpo da aplicação, onde o index é ligado a BottomNavigationBar. Assim, ao clicar no ícone da página desejada na BottomNavigationBar, este widget exibe o conteúdo na íntegra daquela página.
 
 ```
 body: IndexedStack(
@@ -102,36 +81,62 @@ body: IndexedStack(
 )
 ```
 
-### Outros Widgets
-
-Para o título da AppBar não ser texto estático, o que é um requisito definido pela professora, foi necessário criar uma função nomeada construirTitulo que retorna um widget Text, assim permitindo a utilização de um atributo da instância de uma classe.
-
-```
-Widget construirTitulo({
-  required String title
-}) {
-  return Text(
-    title, 
-    style: const TextStyle(
-      // define a cor do texto
-    ),
-  );
-}
-```
-
 ## HomePag
+
+A "Home" é a tela inicial (com índice 0 no IndexedStack da "Main") e ela comporta os seguintes widgets: AppBar, Container, Image, Text, SizedBox e ElevatedButton.
+
+### AppBar
+
+
+
+### Container
+
+
+
+### Image
+
+
+
+### Text
+
+
+
+### SizedBox
+
+
+
+### ElevatedButton
+
 
 
 ## GamePag
 
 
+
+### 
+
 ## ArtePag
 
+
+
+### 
 
 ## CarSelectPag e CarroPag
 
 
+
+### 
+
 ## CenarioSelectPag e CenarioPag
 
+
+
+### 
+
+## DevsPag
+
+
+
+### 
 
 # Vídeo da navegação
