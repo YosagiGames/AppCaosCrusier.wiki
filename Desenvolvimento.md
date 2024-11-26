@@ -14,6 +14,8 @@ A Main é a página principal do aplicativo, ela comporta uma BottomNavigationBa
 
 A BottomNavigationBar é o principal método de navegação da aplicação, ele que leva para quase todas as telas do aplicativo. Ela é feita com um Stack para que ela tenha uma cor de fundo gradiente (o qual é da cor azul) e que os itens da BottomNavigationBar fiquem por cima.
 
+Para o gradiente, foi utilizado um Container utilizando dois de seus parâmetros: "decoration" e "child". No "decoration", um BoxDecoration juntamente de um LinearGradient fazem o gradiente reto de cima para baixo, com inicio e fim, tendo duas cores para formá-lo.
+
 ```
 bottomNavigationBar: Stack(
   children: [
@@ -31,14 +33,14 @@ bottomNavigationBar: Stack(
     ),
 ```
 
-Já na própria função da BottomNavigationBar, são utilizados os seguintes parâmetros:
+Já no próprio objeto BottomNavigationBar, são utilizados os seguintes parâmetros:
 - backgroundColor: para deixar o fundo transparente, mostrando o gradiente.
 - elevation: retirando a elevação da barra.
 - type: definindo que o tipo da barra é fixed, o qual permite que possam ter mais do que 3 itens na barra.
 - fixedColor: definindo a cor do item selecionado, dando destaque.
 - unselectedColor: definindo a cor dos itens não selecionados.
 - currentIndex: definindo que o index é igual a variável _opcaoSelecionada.
-- onTap: define o estado da barra, igualando o parâmetro opcao à variável _opcaoSelecionada para que mude de acordo com a opção selecionada pelo usuário.
+- onTap: realiza a troca de estado do valor de "_opcaoSelecionada", igualando o parâmetro opcao à variável, assim, permitindo que o IndexedStack mude a tela apresentada de acordo com a opção selecionada pelo usuário.
 - items: definindo todos os 6 itens da barra com ícone e label.
 
 ```
@@ -65,7 +67,7 @@ BottomNavigationBar(
 
 ### IndexedStack
 
-O IndexedStack faz parte do corpo da aplicação, onde o index é ligado a BottomNavigationBar. Assim, ao clicar no ícone da página desejada na BottomNavigationBar, este widget exibe o conteúdo na íntegra daquela página.
+O IndexedStack faz parte do corpo da aplicação, onde o index é ligado a BottomNavigationBar por meio do "_opcaoSelecionada". Assim, ao clicar no ícone da página desejada na BottomNavigationBar, este widget exibe o conteúdo na íntegra daquela página.
 
 ```
 body: IndexedStack(
@@ -86,6 +88,8 @@ body: IndexedStack(
 A "Home" é a tela inicial (com índice 0 no IndexedStack da "Main") e ela comporta os seguintes widgets: AppBar, Container, Image, Text, SizedBox e ElevatedButton.
 
 ### AppBar
+
+A AppBar
 
 ```
 AppBar(
@@ -138,7 +142,6 @@ Container(
       ],
     )
   ),
-)
 ```
 
 ### Image
