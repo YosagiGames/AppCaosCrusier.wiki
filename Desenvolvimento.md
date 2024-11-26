@@ -108,7 +108,7 @@ AppBar(
   title: Text(
     caosCrusier.titulo.toUpperCase(),
     style: TextStyle(
-      fontFamily: , // define a 
+      fontFamily: , // define a fonte do texto
       color: , // define a cor do texto
     ),
   ),
@@ -117,7 +117,7 @@ AppBar(
     icon: CircleAvatar(foregroundImage: AssetImage(caosCrusier.imgs[4]),),
     onPressed: () => Navigator.push(
       context,
-      MaterialPageRoute(
+      MaterialPageRoute( // define o caminho da navegação juntamente dos argumentos
         builder: (context) => const DevsPag(),
         settings: RouteSettings(
           arguments: caosCrusier,
@@ -130,7 +130,7 @@ AppBar(
 
 ### Container
 
-O Container é usado por todo o aplicativo da mesma forma
+O Container é usado por todo o aplicativo da mesma forma, para criar um fundo gradiente, as únicas diferenças são as cores e a borda que alteram a depender do uso. Nesta página ele é usado como fundo da tela e fundo das informações, ambos iniciando no topo da página na direita e finalizando no canto inferior esquerdo.
 
 ```
 Container(
@@ -153,6 +153,8 @@ Image.asset(caosCrusier.capa, width: 400, height: 380,),
 
 ### Text
 
+O Text exibe a sinopse do jogo na tela inicial, tendo, por meio do TextStyle, estilização de fonte, cor e definição de tamanho.
+
 ```
 Text(
   caosCrusier.sinopse,
@@ -166,6 +168,8 @@ Text(
 ```
 
 ### SizedBox
+
+O SizedBox é usado para definir o tamanho do 
 
 ```
 SizedBox(
