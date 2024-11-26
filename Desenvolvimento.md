@@ -22,8 +22,8 @@ bottomNavigationBar: Stack(
     Container( // container customizado para ser do tamanho da BottomNavigationBar e dar o efeito gradiente
       decoration: const BoxDecoration(
         gradient: LinearGradient(
-          begin: // define o início do gradiente
-          end: // define o fim do gradiente
+          begin: Alignment.topCenter, // define o início do gradiente
+          end: Alignment.bottomCenter,  // define o fim do gradiente
           colors: [
             // define as cores do gradiente
           ],
@@ -48,8 +48,8 @@ BottomNavigationBar(
   backgroundColor: Colors.transparent,
   elevation: 0,
   type: BottomNavigationBarType.fixed, // define que a BottomnavigationBar pode ter mais do que 3 itens
-  fixedColor: const Color.fromARGB(255, 255, 187, 0),
-  unselectedItemColor: const Color.fromARGB(255, 163, 119, 23),
+  fixedColor: , // define a cor do ícone selecionado
+  unselectedItemColor: , // define a cor do ícone não selecionado
   currentIndex: _opcaoSelecionada,
   onTap: (opcao){
     setState(() {
@@ -108,11 +108,11 @@ AppBar(
   title: Text(
     caosCrusier.titulo.toUpperCase(),
     style: TextStyle(
-      fontFamily: 'MonsterRacing',
-      color: Color.fromARGB(255, 255, 187, 0),
+      fontFamily: , // define a 
+      color: , // define a cor do texto
     ),
   ),
-  centerTitle: true,
+  centerTitle: true, // define que o texto vai ser centralizado 
   leading: caosCrusier.construirIconButton(
     icon: CircleAvatar(foregroundImage: AssetImage(caosCrusier.imgs[4]),),
     onPressed: () => Navigator.push(
@@ -130,6 +130,8 @@ AppBar(
 
 ### Container
 
+O Container é usado por todo o aplicativo da mesma forma
+
 ```
 Container(
   decoration: const BoxDecoration(
@@ -137,8 +139,7 @@ Container(
       begin: Alignment.topRight,
       end: Alignment.bottomLeft,
       colors: [
-        Color.fromARGB(255, 64, 4, 89),
-        Color.fromARGB(255, 14, 1, 55),
+        // define as cores do gradiente
       ],
     )
   ),
