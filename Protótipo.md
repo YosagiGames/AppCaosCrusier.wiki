@@ -167,7 +167,7 @@ Para compor seus elementos, a tela Sobre o Jogo recebe a instância da classe "J
 
 #### Imagem do protótipo
 
-<img src="" width = 400px heigth = 500px> <br>
+<img src="https://github.com/user-attachments/assets/5ec350df-dba5-4b4f-bf22-ce605ce676f3" width = 400px heigth = 500px> <br>
 (Fonte: Yosagi Games, 2024)
 
 #### Descrição da tela
@@ -194,7 +194,7 @@ Esta tela será alimentada pela instância da classe “Enduro” da seguinte fo
 
 #### Imagem do protótipo
 
-<img src="" width = 400px heigth = 500px> <br>
+<img src="https://github.com/user-attachments/assets/b95ea887-8d95-4c5c-afe7-7a7e0ed9ba8b" width = 400px heigth = 500px> <br>
 (Fonte: Yosagi Games, 2024)
 
 #### Descrição da tela
@@ -209,7 +209,7 @@ Esta tela será alimentada pela instância da classe “Enduro” da seguinte fo
 
 #### Imagem do protótipo
 
-<img src="" width = 400px heigth = 500px> <br>
+<img src="https://github.com/user-attachments/assets/addbae17-24e9-4e75-8f0e-df53c95b8a15" width = 400px heigth = 500px> <br>
 (Fonte: Yosagi Games, 2024)
 
 #### Descrição da tela
@@ -224,7 +224,7 @@ Esta tela será alimentada pela instância da classe “Enduro” da seguinte fo
 
 #### Imagem do protótipo
 
-<img src="" width = 400px heigth = 500px> <br>
+<img src="https://github.com/user-attachments/assets/8998e0a1-3fb4-4860-8d11-798c5d9a0b9d" width = 400px heigth = 500px> <br>
 (Fonte: Yosagi Games, 2024)
 
 #### Descrição da tela
@@ -239,7 +239,7 @@ Esta tela será alimentada pela instância da classe “Enduro” da seguinte fo
 
 #### Imagem do protótipo
 
-<img src="" width = 400px heigth = 500px> <br>
+<img src="https://github.com/user-attachments/assets/c3a19ca9-2e6e-452f-9500-a1a9d6184c25" width = 400px heigth = 500px> <br>
 (Fonte: Yosagi Games, 2024)
 
 #### Descrição da tela
