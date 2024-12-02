@@ -8,6 +8,10 @@ _Caso queira conferir nosso projeto, veja <a href="https://github.com/YosagiGame
 
 O aplicativo móvel relativo a Caos Crusier se trata de um guia para o usuário conhecer mais sobre o jogo e, portanto, se aprofundar no universo dele.
 
+# Necessidade do cliente
+
+O cliente requisitou um aplicativo para dispositivos móveis que pudesse servir como um guia para Caos Crusier, com informações desde as mais básicas até as mais específicas. Deveria ter foco no jogo, mas também teria que mostrar quem fez parte do desenvolvimento e suas funções no projeto e ter um espaço reservado para a inspiração do jogo.
+
 # Protótipo
 
 O aplicativo terá três telas principais e para a prototipação os critérios para definir a distribuição de informações foram considerados:
@@ -241,7 +245,7 @@ Os widgets a serem usados na página serão: AppBar, CarouselSlider, Text e Icon
 
 
 
-### Devs
+### Créditos
 
 #### Imagem do protótipo
 
@@ -256,7 +260,12 @@ Os widgets a serem usados na página serão: AppBar, CircleAvatar, ListView, Ima
 
 #### Identificação da Associação de Atributos e Métodos
 
+Esta tela recebe informações de duas classes: "Empresa" e "Dev", cada uma tendo uma função na página.
 
+Sobre a classe "Empresa", seus atributos são direcionados ao campo reservado para a empresa e se dá da seguinte forma:
+- "nome": é o nome da empresa e mostra-se por meio do método "construirTitulo" desta mesma página.
+- "logo": este atributo guarda o caminho da logo da empresa e 
+- "": 
 
 ## Escolha de cores
 
