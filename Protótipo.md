@@ -209,7 +209,17 @@ Os widgets que estarão presentes nesta tela são: Text, Image, IconButton e Sin
 
 #### Identificação da Associação de Atributos e Métodos
 
+A tela recebe a instância da classe de mesmo nome e seus conteúdos são preenchidos da seguinte forma:
 
+- "textosPag": é uma lista de strings que servirão para alimentar os textos complementares da página (como o título da AppBar, por exemplo).
+- "imgs": é uma lista de string e alimenta as imagens desta página.
+- "origemCorrida": este atributo é uma string comum e serve para expor a origem da corrida na qual o jogador está correndo, sendo ligada a um widget de texto.
+- "histGeral": uma string simples que armazena a história geral do universo e é conectado a  um widget Text.
+- "histCorrida": esta string comum refere-se a história da corrida e seu funcionamento e conecta-se a um widget de texto.
+- "icons": esta lista de IconData será responsável pela seta de retorno para a tela anterior que fica na AppBar.
+- “construirTitleAppBar”: método com o tipo de retorno Widget que irá construir o título da AppBar.
+- “construirTitulo”: método com o tipo de retorno Widget que irá construir os títulos da página.
+- "construirIconButton": este método exibe o botão de retornar para a página anterior.
 
 ### Carros
 
@@ -264,8 +274,16 @@ Esta tela recebe informações de duas classes: "Empresa" e "Dev", cada uma tend
 
 Sobre a classe "Empresa", seus atributos são direcionados ao campo reservado para a empresa e se dá da seguinte forma:
 - "nome": é o nome da empresa e mostra-se por meio do método "construirTitulo" desta mesma página.
-- "logo": este atributo guarda o caminho da logo da empresa e 
-- "": 
+- "logo": este atributo guarda o caminho da logo da empresa e é exibido por meio de um CircleAvatar.
+- "desc": esta string apresenta uma breve descrição da empresa e liga-se a um widget Text.
+
+Já sobre a classe "Dev", ela alimenta os conteúdos de um ListView da seguinte maneira:
+
+- "construirTitulo" (presente em ambas as classes): este método exibe os nomes da empresa e de cada integrante da equipe.
+- "construirTitleAppBar" (classe Dev): método com o tipo de retorno Widget que irá construir o título da AppBar.
+- "construirIconButton" (classe Empresa): este método exibe o botão de retornar para a página anterior. 
+
+Por fim, em relação aos métodos de ambas as classes, eles se fazem presentes
 
 ## Escolha de cores
 
