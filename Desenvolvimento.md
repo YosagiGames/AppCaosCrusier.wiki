@@ -4,281 +4,134 @@ Esta página tem o intuito de apresentar todo o desenvolvimento do aplicativo in
 
 # Detalhamento do desenvolvimento
 
-Inicialmente, foi criado o aplicativo usando o Visual Studio Code e a extensão Flutter (que utiliza a linguagem de programação Dart) com uma única página. O método de navegação foi decidido logo no começo, o qual é pela BottomNavigationBar, assim como diversos detalhes visuais da aplicação e onde cada informação iria ficar. (Para ver mais, leia <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Prot%C3%B3tipo"> Protótipo </a>)
+A aplicação tendo o funcionamento de ser um aplicativo informativo tem como base navegação (devido à organização do aplicativo), textos e imagens que ilustram esses textos. Portanto, para iniciar o projeto, foi criada uma nova aplicação por meio da extensão Flutter, do Visual Studio Code, que utiliza a linguagem Dart como sua base. Além disso, como parte das exigências, todos os conteúdos estéticos da aplicação não poderiam ser estáticos, ou seja, deveriam ser provenientes da instância de uma classe, também conhecido como objeto, de tal forma, o diagrama de classes (vide <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Estudo-de-Caso-e-Diagramas"> Estudo de Casos </a>) foi pensado para suprir essa necessidade, assim cada tela é alimentada por uma (ou mais) classe. (Para ver mais, leia <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Prot%C3%B3tipo"> Protótipo </a>)
 
 ## Main
 
-A Main é a página principal do aplicativo, ela comporta uma BottomNavigationBar e um IndexedStack.
-
-### BottomNavigationBar
-
-A BottomNavigationBar é o principal método de navegação da aplicação, ele que leva para quase todas as telas do aplicativo. Ela é feita com um Stack para que ela tenha uma cor de fundo gradiente (o qual é da cor azul) e que os itens da BottomNavigationBar fiquem por cima.
-
-Para o gradiente, foi utilizado um Container utilizando dois de seus parâmetros: "decoration" e "child". No "decoration", um BoxDecoration juntamente de um LinearGradient fazem o gradiente reto de cima para baixo, com inicio e fim, tendo duas cores para formá-lo.
-
-```
-bottomNavigationBar: Stack(
-  children: [
-    Container( // container customizado para ser do tamanho da BottomNavigationBar e dar o efeito gradiente
-      decoration: const BoxDecoration(
-        gradient: LinearGradient(
-          begin: Alignment.topCenter, // define o início do gradiente
-          end: Alignment.bottomCenter,  // define o fim do gradiente
-          colors: [
-            // define as cores do gradiente
-          ],
-        ),
-      ),
-      height: 60, // altura do container/appbar
-    ),
-```
-
-Já no próprio objeto BottomNavigationBar, são utilizados os seguintes parâmetros:
-- backgroundColor: para deixar o fundo transparente, mostrando o gradiente.
-- elevation: retirando a elevação da barra.
-- type: definindo que o tipo da barra é fixed, o qual permite que possam ter mais do que 3 itens na barra.
-- fixedColor: definindo a cor do item selecionado, dando destaque.
-- unselectedColor: definindo a cor dos itens não selecionados.
-- currentIndex: definindo que o index é igual a variável _opcaoSelecionada.
-- onTap: realiza a troca de estado do valor de "_opcaoSelecionada", igualando o parâmetro opcao à variável, assim, permitindo que o IndexedStack mude a tela apresentada de acordo com a opção selecionada pelo usuário.
-- items: definindo todos os 6 itens da barra com ícone e label.
-
-```
-BottomNavigationBar(
-  backgroundColor: Colors.transparent,
-  elevation: 0,
-  type: BottomNavigationBarType.fixed, // define que a BottomnavigationBar pode ter mais do que 3 itens
-  fixedColor: , // define a cor do ícone selecionado
-  unselectedItemColor: , // define a cor do ícone não selecionado
-  currentIndex: _opcaoSelecionada,
-  onTap: (opcao){
-    setState(() {
-      _opcaoSelecionada = opcao;
-    }); // define o estado da BottomNavigationBar de acordo com a opção que foi selecionada
-  },
-  items: const [ // itens da BottomNavigationBar
-    BottomNavigationBarItem(
-      icon: // define o ícone da página na bottomnavigationbar
-      label: // exibe o nome da página
-    ),
-  ], 
-),
-```
-
-### IndexedStack
-
-O IndexedStack faz parte do corpo da aplicação, onde o index é ligado a BottomNavigationBar por meio do "_opcaoSelecionada". Assim, ao clicar no ícone da página desejada na BottomNavigationBar, este widget exibe o conteúdo na íntegra daquela página.
-
-```
-body: IndexedStack(
-  index: _opcaoSelecionada,
-  children: const <Widget>[
-    HomePag(),
-    GamePag(),
-    HistoriaPag(),
-    ArtePag(),
-    CarSelectPag(),
-    CenarioSelectPag(),
-  ],
-)
-```
-
-## HomePag
-
-A "Home" é a tela inicial (com índice 0 no IndexedStack da "Main") e ela comporta os seguintes widgets: AppBar, Container, Image, Text, SizedBox e ElevatedButton.
-
-### AppBar
-
-A AppBar
-
-```
-AppBar(
-  flexibleSpace: Container(
-    decoration: const BoxDecoration(
-      gradient: LinearGradient(
-        begin: Alignment.topCenter,
-        end: Alignment.bottomCenter,
-        colors: <Color>[
-          Color.fromARGB(255, 26, 0, 39), 
-          Color.fromARGB(255, 125, 0, 132),
-        ]
-      ),
-    ),
-  ), // cor de fundo da AppBar
-  title: Text(
-    caosCrusier.titulo.toUpperCase(),
-    style: TextStyle(
-      fontFamily: , // define a fonte do texto
-      color: , // define a cor do texto
-    ),
-  ),
-  centerTitle: true, // define que o texto vai ser centralizado 
-  leading: caosCrusier.construirIconButton(
-    icon: CircleAvatar(foregroundImage: AssetImage(caosCrusier.imgs[4]),),
-    onPressed: () => Navigator.push(
-      context,
-      MaterialPageRoute( // define o caminho da navegação juntamente dos argumentos
-        builder: (context) => const DevsPag(),
-        settings: RouteSettings(
-          arguments: caosCrusier,
-        ),
-      ),
-    ),
-  ),
-),
-```
-
-### Container
-
-O Container é usado por todo o aplicativo da mesma forma, para criar um fundo gradiente, as únicas diferenças são as cores e a borda que alteram a depender do uso. Nesta página ele é usado como fundo da tela e fundo das informações, ambos iniciando no topo da página na direita e finalizando no canto inferior esquerdo.
-
-```
-Container(
-  decoration: const BoxDecoration(
-    gradient: LinearGradient(
-      begin: Alignment.topRight,
-      end: Alignment.bottomLeft,
-      colors: [
-        // define as cores do gradiente
-      ],
-    )
-  ),
-```
-
-### Image
-
-```
-Image.asset(caosCrusier.capa, width: 400, height: 380,),
-```
-
-### Text
-
-O Text exibe a sinopse do jogo na tela inicial, tendo, por meio do TextStyle, estilização de fonte, cor e definição de tamanho.
-
-```
-Text(
-  caosCrusier.sinopse,
-  textAlign: TextAlign.justify,
-  style: TextStyle(
-    fontFamily: 'ABeeZee',
-    fontSize: 15,
-    color: Colors.white,
-  ),
-),
-```
-
-### SizedBox
-
-O SizedBox é usado para definir o tamanho do 
-
-```
-SizedBox(
-  height: 40,
-  child: ElevatedButton(
-    onPressed: () => navegacao(const GamePag()),
-    style: const ButtonStyle(
-      backgroundColor: WidgetStatePropertyAll(Color.fromARGB(255, 255, 187, 0))
-    ),
-    child: caosCrusier.construirTextoBotao(title: caosCrusier.textosPag[0])
-  ),
-),
-```
-
-### Outros Widgets
-
-Os widgets a seguir estão declarados dentro da classe Jogo
-
-```
-Widget construirTitulo({required String title}){
-  return Text(
-    title,
-    textAlign: TextAlign.center,
-    style: TextStyle(
-      fontFamily: 'Horizon',
-      fontSize: 20,
-      color: Color.fromARGB(255, 255, 187, 0),
-    ),
-  );
-}
-```
-
-```
-Widget construirTitleAppBar({required String title}){
-  return Text(
-    title,
-    style: TextStyle(
-      fontFamily: 'MonsterRacing',
-      fontSize: 25,
-      color: Color.fromARGB(255, 255, 187, 0),
-    ),
-  );
-}
-```
-
-```
-Widget construirTextoBotao({required String title}){
-  return Text(
-    title,
-    style: TextStyle(
-      fontFamily: 'AbeeZee',
-      fontSize: 15,
-      color: Color.fromARGB(255, 0, 0, 0),
-    ),
-  );
-}
-```
-
-```
-Widget construirIconButton({
-  required VoidCallback onPressed,
-  required Widget icon,
-}){
-  return IconButton(
-    onPressed: onPressed,
-    icon: icon,
-    color: Color.fromARGB(255, 255, 187, 0),
-  );
-}
-```
-
-## GamePag
+### Imagem
 
 
 
-### AppBar
+### Descrição
 
-A AppBar nesta tela é usada da mesma forma que foi usada na 
+Iniciando na programação, a Main foi criada e é a tela principal da aplicação, sendo ela a primeira que aparece ao abrir o aplicativo, portanto, essa página é introdutória ao jogo, exibindo sua capa (mostrada por meio de um widget de imagem chamado Image, o qual exibe uma imagem por meio do seu caminho, no caso dessa aplicação, é por meio do caminho local) juntamente da sinopse (exibida por um widget de texto chamado “Text”) e dois botões (widget nomeado como “ElevatedButton”), um que encaminha para uma página com informações mais específicas sobre Caos Crusier e outro que leva para uma tela reservada unicamente sobre Enduro, a inspiração para Caos Crusier ser criado. Em sua estrutura, ela também possui uma barra superior, chamada de App Bar, a qual contém em seu fundo um gradiente de tons de roxo, o nome do jogo e à esquerda um ícone interativo com a imagem do logo da empresa, este que, ao clicar, direciona o usuário para a página de créditos.
 
-## ArtePag
+Esta página recebe as informações da classe “Jogo”, no entanto, utiliza apenas os atributos dos textos complementares, do título, da capa e da sinopse para exibir o seu conteúdo. Os títulos mostrados são evidenciados por meio de um dos métodos desta classe, o qual retorna um widget para a tela (sendo o “Text”) com as informações e formatação desejada.
 
+Por fim, como parte da decoração da página, existem containers coloridos com gradientes de roxo (que possuem o fundo da página contendo tons mais escuros do que os que ficam atrás das informações) e os botões e textos em destaque têm a mesma cor que os ícones da barra de navegação.
 
+### Alterações Feitas
 
-### 
+A Main teve várias alterações ao longo do desenvolvimento, mas a principal que teve foi a unificação da “Home”, que antes era uma página separada visando a funcionalidade do método de navegação anterior da aplicação, que era uma barra de navegação inferior (tal necessitava de uma página própria para ela). Outra alteração foi a adição de um ícone interativo com o logo da Yosagi Games (a empresa desenvolvedora de Caos Crusier) onde, ao ser pressionado, leva para uma página de créditos.
 
+## Sobre o Jogo
 
-
-## CarSelectPag e CarroPag
-
-
-
-### 
+### Imagem(ns) 
 
 
 
-## CenarioSelectPag e CenarioPag
+### Descrição
+
+A tela sobre o jogo contém diversos textos informativos sobre o jogo junto de algumas imagens retiradas do próprio jogo, seu conteúdo consiste em textos,  imagens e dois botões, um que encaminha o usuário para uma tela sobre os carros e cenários e outro que leva para uma tela específica sobre a história do jogo, todos implementados com os mesmos widgets que a Main utiliza. A App Bar desta página é composta pelo mesmo gradiente que a tela principal, o título da página e um ícone de seta para a esquerda (simbolizando retorno) com a função de voltar para a Main.
+
+Esta página recebe como um argumento da navegação a instância da classe “Jogo” que foi feita no arquivo da Main, nesta página quase todos os atributos são usados (exceto a capa e a sinopse, que já foram utilizadas na tela inicial). Os títulos e ícones mostrados são evidenciados por meio dos métodos desta classe, os quais retornam um widget para a tela (sendo o “Text”, igual na tela principal, e “Icon Button”) com as informações e formatação desejada.
+
+Por fim, como parte da decoração da página, existem containers coloridos com gradientes de roxo (que possuem o fundo da página contendo tons mais escuros do que os que ficam atrás das informações) e os botões e textos em destaque têm a mesma cor que os ícones da barra de navegação. 
+
+### Alterações feitas
+
+A única alteração feita nesta página foi a adição de um ElevatedButton que encaminha para a tela de seleção de carros e cenários. 
+
+## Seleção de Carros e Cenários
+
+### Imagem(ns) 
 
 
 
-### 
+### Descrição
+
+A tela de seleção de carros e cenários consiste em dois containers onde cada um possui o título e um carrossel de imagens interativo (chamado de “Carousel Slider”), que, quando o usuário pressiona a imagem do carro ou cenário desejado, ele é encaminhado para uma tela sobre aquilo que deseja ver. A App Bar desta página é composta pelo mesmo gradiente que a tela principal, o título da página e um ícone de seta para a esquerda (simbolizando retorno) com a função de voltar para a Main.
+
+Assim como as outras telas, esta também é alimentada por uma classe, no caso essa é alimentada pelas classes “Carro” e “Cenario”, as usando para as imagens nos carrosséis e os textos, além do métodos que são usados para exibir os títulos e ícones, da mesma forma que as outras telas.
+
+Por fim, como parte da decoração da página, existem containers coloridos com gradientes de roxo (que possuem o fundo da página contendo tons mais escuros do que os que ficam atrás das informações) e os botões e textos em destaque têm a mesma cor que os ícones da barra de navegação.
+
+### Alterações feitas
+
+As únicas alterações realizadas nesta página foram a unificação das páginas de seleção de carros e seleção de cenários e trocar as listas por carrosséis de imagem interativos.
+
+## Carros
+
+### Imagem(ns) 
 
 
 
-## DevsPag
+### Descrição
+
+Com a navegação por meio do carrossel da tela anterior (seleção de carros e cenários), esta tela recebe como argumento a instância da classe “Carro” para compor seu conteúdo juntamente da classe “Piloto”. Desta forma, o conteúdo desta página se baseia nas informações básicas de cada carro e piloto que são exibidas por meio de alguns widgets de texto e um carrossel de imagens com fotos deles. Ademais, os títulos e ícones são exibidos da mesma forma que nas outras telas, só que feitos com métodos presentes nas classes supracitadas. Por fim, App Bar desta página é composta pelo mesmo gradiente que as telas anteriores, o título da página e um ícone de seta para a esquerda (simbolizando retorno) com a função de voltar para a tela anterior.
+
+Como parte da decoração da página, existem containers coloridos com gradientes de roxo (que possuem o fundo da página contendo tons mais escuros do que os que ficam atrás das informações) e os botões e textos em destaque têm a mesma cor que os ícones da barra de navegação.
+
+## Cenários
+
+### Imagem(ns) 
 
 
 
-### 
+### Descrição
+
+A tela dos cenários tem o mesmo propósito que a tela de carros, também possuindo um carrossel de imagens e textos informativos sobre o cenário em questão e os títulos sendo feitos da mesma maneira, no entanto, seu foco são os cenários. No quesito orientação a objetos, esta tela recebe como argumento por meio da navegação as informações da instância da classe “Cenario” e seus métodos são aplicados da mesma forma que as telas anteriores. Por fim, App Bar desta página é composta pelo mesmo gradiente que as telas anteriores, o título da página e um ícone de seta para a esquerda (simbolizando retorno) com a função de voltar para a tela anterior.
+
+Como parte da decoração da página, existem containers coloridos com gradientes de roxo (que possuem o fundo da página contendo tons mais escuros do que os que ficam atrás das informações) e os botões e textos em destaque têm a mesma cor que os ícones da barra de navegação.
+
+## Nossa Inspiração
+
+### Imagem(ns) 
 
 
+
+### Descrição
+
+A tela sobre a nossa inspiração é focada no jogo “Enduro”, da Atari, e ela expõe as características base do jogo por meio de widgets de imagem, texto e um carrossel, assim como as outras telas. Ademais, a classe responsável por “abastecer” os widgets da página é a “Enduro” e seus métodos são implementados da mesma forma que nas outras páginas. Por fim, App Bar desta página é composta pelo mesmo gradiente que as telas anteriores, o título da página e um ícone de seta para a esquerda (simbolizando retorno) com a função de voltar para a tela anterior.
+
+Como parte da decoração da página, existem containers coloridos com gradientes de roxo (que possuem o fundo da página contendo tons mais escuros do que os que ficam atrás das informações) e os botões e textos em destaque têm a mesma cor que os ícones da barra de navegação.
+
+### Alterações feitas
+
+Devido à adversidades, foi necessário remover o pedaço da página que era reservado para o gameplay.
+
+## História
+
+### Imagem(ns) 
+
+
+
+### Descrição
+
+A tela de história é a mais simples do aplicativo, consistindo em apenas textos e uma imagem do mapa mundial do universo para explicar a história de Caos Crusier, os quais são alimentados pela classe “História” incluindo os títulos. Por fim, App Bar desta página é composta pelo mesmo gradiente que as telas anteriores, o título da página e um ícone de seta para a esquerda (simbolizando retorno) com a função de voltar para a tela anterior.
+
+Como parte da decoração da página, existem containers coloridos com gradientes de roxo (que possuem o fundo da página contendo tons mais escuros do que os que ficam atrás das informações) e os botões e textos em destaque têm a mesma cor que os ícones da barra de navegação.
+
+### Alterações feitas
+
+A única diferenciação da página finalizada para a prototipação é que a versão final tem apenas uma imagem nesta página, essa decisão foi tomada após perceber a falta de necessidade de mais imagens para esta tela.
+
+## Créditos
+
+### Imagem(ns) 
+
+
+
+### Descrição
+
+Por fim, a tela de créditos foi feita usando os seguintes widgets: Circle Avatar exibindo a logo da empresa em uma imagem com formato circular, vários textos (com a descrição da empresa e as funções de cada integrante da equipe) e a parte sobre os desenvolvedores foi posta em um List View. Ademais, App Bar desta página é composta pelo mesmo gradiente que as telas anteriores, o título da página e um ícone de seta para a esquerda (simbolizando retorno) com a função de voltar para a tela anterior.
+
+Além disso, como parte da orientação a objetos, os conteúdos desta página recebem informações das classes “Empresa” e “Devs”, incluindo os métodos de cada uma que são os mesmos que das outras classes e implementados da mesma forma que elas.
+
+E como parte da decoração da página, existem containers coloridos com gradientes de roxo (que possuem o fundo da página contendo tons mais escuros do que os que ficam atrás das informações) e os botões e textos em destaque têm a mesma cor que os ícones da barra de navegação.
+
+## Arte
+
+Devido a uma revisão no protótipo e no projeto como um todo, foi decidido que esta página não existiria mais por uma falta de necessidade de uma página sobre a arte.
 
 # Vídeo da navegação
