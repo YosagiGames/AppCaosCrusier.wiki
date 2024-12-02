@@ -77,11 +77,57 @@ Os widgets usados nesta tela serão: Text, CarouselSlider, Image, ListView e Sin
 #### Identificação da Associação de Atributos e Métodos
 
 A classe responsável por essa tela é a classe “Arte” e a ligação será feita da seguinte forma:
-- “titulo”: é uma string comum e servirá como conteúdo dos widgets de texto que são usados como título das -“categorias” (como “HUD”, por exemplo).
+- “titulo”: é uma string comum e servirá como conteúdo dos widgets de texto que são usados como título das “categorias” (como o HUD, por exemplo).
 -“textos”: é uma lista de strings que servirão para alimentar os textos complementares da página (como o título da App Bar ou os nomes das músicas, por exemplo).
 - “caminhos”: este atributo é uma string que servirá para abastecer as imagens dos carrosséis e os áudios das músicas com seus respectivos caminhos.
 - “desc”: é uma string comum e irá abastecer as widgets de texto que exibirão a descrição de cada carrossel.
-icons: este atributo alimentará os ícones de play e pause das músicas.
+- "icons": este atributo alimentará os ícones de play e pause das músicas.
+- “construirTitleAppBar”: método com o tipo de retorno Widget que irá construir o título da AppBar.
+- “construirTitulo”: método com o tipo de retorno Widget que irá construir os títulos da página.
+
+### Seleção de Carros
+
+#### Imagem do protótipo
+
+<img src="https://github.com/user-attachments/assets/b4a50c41-67c7-41ec-a06c-68888fe9d2d4" width = 400px heigth = 500px> <br>
+(Fonte: Yosagi Games, 2024)
+
+#### Descrição da tela
+
+A tela de seleção de carro terá o intuito de exibir uma lista de todos os carros jogáveis do jogo, portando o nome do carro, uma imagem dele e o nome de seu piloto. Além disso, esta página também irá conter uma barra superior com o título do jogo.
+
+Os widgets a serem usados na página serão: Image, Text e ListView.
+
+#### Identificação da Associação de Atributos e Métodos
+
+Essa tela recebe informações das seguintes classes: “Carro” e “Piloto”, e estão associadas da seguinte maneira:
+- “textosPags” (classe Carro): é uma lista de strings e alimenta o título da AppBar.
+- “nomeCarro” (classe Carro): é uma string comum e exibe o nome dos carros na lista.
+- "nomePiloto" (classe Piloto): é uma string simples e alimenta o texto que exibe o nome do piloto.
+- “img” (classe Carro): é uma lista de string e alimenta a imagem dos carros na lista.
+- “construirTitleAppBar” (classe Carro): método com o tipo de retorno Widget que irá construir o título da AppBar.
+- “construirTitulo” (classe Carro): método com o tipo de retorno Widget que irá construir os títulos da página.
+
+
+### Seleção de Cenários
+
+#### Imagem do protótipo
+
+<img src="" width = 400px heigth = 500px> <br>
+(Fonte: Yosagi Games, 2024)
+
+#### Descrição da tela
+
+A tela de seleção de cenário tem o intuito de exibir uma lista de todos os cenários do jogo, portando o nome do cenário, uma imagem dele e seu nome original. Além disso, esta página também irá conter uma barra superior com o título do jogo.
+Os widgets a serem usados na página serão: Image, Text e List View.
+
+#### Identificação da Associação de Atributos e Métodos
+
+Essa tela recebe informações da classe "Cenario", sendo sua base a mesma que a da tela de Seleção de Carros, e está associadas da seguinte maneira:
+- “textosPags”: é uma lista de strings e alimenta o título da AppBar.
+- “nome”: é uma string comum e exibe o nome dos cenários na lista.
+- "nomeOg": é uma string simples e alimenta o texto que exibe o nome original do cenário.
+- “img”: é uma lista de string e alimenta a imagem dos carros na lista.
 - “construirTitleAppBar”: método com o tipo de retorno Widget que irá construir o título da AppBar.
 - “construirTitulo”: método com o tipo de retorno Widget que irá construir os títulos da página.
 
@@ -99,6 +145,37 @@ A tela “Sobre o Jogo” é a segunda da aplicação, ela apresenta Caos Crusie
 Os widgets a serem usados na página serão: AppBar, BottomNavigationBar, Text, Image, ElevatedButton e IconButton.
 
 #### Identificação da Associação de Atributos e Métodos
+
+Para compor seus elementos, a 
+
+### 
+
+#### Imagem do protótipo
+
+<img src="" width = 400px heigth = 500px> <br>
+(Fonte: Yosagi Games, 2024)
+
+#### Descrição da tela
+
+
+
+#### Identificação da Associação de Atributos e Métodos
+
+
+
+### 
+
+#### Imagem do protótipo
+
+<img src="" width = 400px heigth = 500px> <br>
+(Fonte: Yosagi Games, 2024)
+
+#### Descrição da tela
+
+
+
+#### Identificação da Associação de Atributos e Métodos
+
 
 
 
