@@ -4,7 +4,21 @@ Esta página tem o intuito de apresentar todo o desenvolvimento do aplicativo in
 
 # Detalhamento do desenvolvimento
 
-A aplicação tendo o funcionamento de ser um aplicativo informativo tem como base navegação (devido à organização do aplicativo), textos e imagens que ilustram esses textos. Portanto, para iniciar o projeto, foi criada uma nova aplicação por meio da extensão Flutter, do Visual Studio Code, que utiliza a linguagem Dart como sua base. Além disso, como parte das exigências, todos os conteúdos estéticos da aplicação não poderiam ser estáticos, ou seja, deveriam ser provenientes da instância de uma classe, também conhecido como objeto, de tal forma, o diagrama de classes (vide <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Estudo-de-Caso-e-Diagramas"> Estudo de Casos </a>) foi pensado para suprir essa necessidade, assim cada tela é alimentada por uma (ou mais) classe. (Para ver mais, leia <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Prot%C3%B3tipo"> Protótipo </a>)
+A aplicação tendo o funcionamento de ser um aplicativo informativo tem como base navegação (devido à organização do aplicativo), textos e imagens que ilustram esses textos. Portanto, para iniciar o projeto, foi criada uma nova aplicação por meio da extensão Flutter, do Visual Studio Code, que utiliza a linguagem Dart como sua base. Além disso, como parte das exigências, todos os conteúdos estéticos da aplicação não poderiam ser estáticos, ou seja, deveriam ser provenientes da instância de uma classe, também conhecido como objeto, de tal forma, o diagrama de classes (vide <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Estudo-de-Caso-e-Diagramas"> Estudo de Casos </a>) foi pensado para suprir essa necessidade, assim cada tela é alimentada por uma (ou mais) classe.
+
+_Para ver mais, leia <a href="https://github.com/YosagiGames/AppCaosCrusier/wiki/Prot%C3%B3tipo"> Protótipo </a>_
+
+## Widgets utilizados
+
+- AppBar: a barra superior no aplicativo e irá conter o nome do jogo.
+- CarouselSlider: é widget de carrossel de itens que permite que o usuário passe para o lado manualmente ou após um determinado tempo de inatividade.
+- CircleAvatar: é um widget que permite com que uma imagem de formato circular seja exibida.
+- Elevated Button: é um botão interativo que realizará alguma função definida para ele ao ser pressionado.
+- IconButton: exibe um Icon e permite com que eles sejam interativos, assim, ele irá realizar uma função após ser pressionado.
+- Image: widget que que permite a exibição de imagens na aplicação;
+- ListView: exibe uma lista de itens organizados de maneira linear onde é permitido rolar caso ocorra um “overflow” de widgets.
+- SingleChildScrollView: scroll simples que irá permitir a exibição do conteúdo completo da página, mesmo que ultrapasse o limite da tela.
+- Text: um widget simples de texto do tipo String.
 
 ## Main
 
