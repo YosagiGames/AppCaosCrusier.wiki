@@ -178,3 +178,5 @@ E como parte da decoração da página, existem containers coloridos com gradien
 Devido a uma revisão no protótipo e no projeto como um todo, foi decidido que esta página não existiria mais por uma falta de necessidade de uma página sobre a arte.
 
 # Vídeo da navegação
+
+<a href="https://drive.google.com/file/d/1yCkv-hF8lLEuXt0ENmaX6XaUw-ort6dF/view?usp=drive_link"> Vídeo do aplicativo </a>
