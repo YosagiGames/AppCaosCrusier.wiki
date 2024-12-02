@@ -238,6 +238,28 @@ Os widgets a serem usados na página serão: AppBar, CarouselSlider, Text e Icon
 
 
 
+Em relação à classe "Carro", essa classe se faz presente na página da seguinte forma:
+
+- 
+- 
+- 
+- 
+- 
+- 
+
+Já sobre a classe "Piloto", temos ela se fazendo presente da seguinte forma:
+
+- 
+- 
+- 
+- 
+- 
+
+E sobre os métodos:
+-"construirTitulo" (classe Carro): este método exibe os títulos da página.
+- "construirTitleAppBar" (classe Carro): método com o tipo de retorno Widget que irá construir o título da AppBar.
+- "construirIconButton" (classe Piloto): este método exibe o botão de retornar para a página anterior. 
+
 ### Cenários
 
 #### Imagem do protótipo
@@ -253,7 +275,18 @@ Os widgets a serem usados na página serão: AppBar, CarouselSlider, Text e Icon
 
 #### Identificação da Associação de Atributos e Métodos
 
-
+"textosPag": é uma lista de strings que servirão para alimentar os textos complementares da página (como o título da AppBar, por exemplo).
+- "nome": é o nome do cenário em questão e mostra-se por meio do método "construirTitulo" desta mesma classe.
+- "nomeOg": essa 
+- "img": é uma lista de string e alimenta as imagens desta página.
+- "desc": alimenta a parte reservada para a descrição do cenário.
+- "estetica": este atributo é referente a parte estética do cenário e é exposto por meio de um Text.
+- "desafios": esta string se refere aos fatores de dificuldade do cenário e é apresentada por meio de um Text.
+- "historia": 
+- "icons": esta lista de IconData será responsável pela seta de retorno para a tela anterior que fica na AppBar.
+- “construirTitleAppBar”: método com o tipo de retorno Widget que irá construir o título da AppBar.
+- “construirTitulo”: método com o tipo de retorno Widget que irá construir os títulos da página.
+- "construirIconButton": este método exibe o botão de retornar para a página anterior.
 
 ### Créditos
 
@@ -273,17 +306,21 @@ Os widgets a serem usados na página serão: AppBar, CircleAvatar, ListView, Ima
 Esta tela recebe informações de duas classes: "Empresa" e "Dev", cada uma tendo uma função na página.
 
 Sobre a classe "Empresa", seus atributos são direcionados ao campo reservado para a empresa e se dá da seguinte forma:
-- "nome": é o nome da empresa e mostra-se por meio do método "construirTitulo" desta mesma página.
+- "nome": é o nome da empresa e mostra-se por meio do método "construirTitulo" desta mesma classe.
 - "logo": este atributo guarda o caminho da logo da empresa e é exibido por meio de um CircleAvatar.
 - "desc": esta string apresenta uma breve descrição da empresa e liga-se a um widget Text.
 
 Já sobre a classe "Dev", ela alimenta os conteúdos de um ListView da seguinte maneira:
 
+- "nome": quase que da mesma forma que no nome da empresa, estre atributo é o nome do integrante o qual a instância se refere e mostra-se por meio do método "construirTitulo" desta classe.
+- "foto": é responsável por armazenar o caminho de uma foto do integrante em questão e exibí-la por meio de um widget Image.
+- "funcao": refere-se à função de cada integrante no desenvolvimento do projeto e é exibido por um Text.
+
+Por fim, em relação aos métodos de ambas as classes, eles se fazem presentes da seguinte forma: 
+
 - "construirTitulo" (presente em ambas as classes): este método exibe os nomes da empresa e de cada integrante da equipe.
 - "construirTitleAppBar" (classe Dev): método com o tipo de retorno Widget que irá construir o título da AppBar.
 - "construirIconButton" (classe Empresa): este método exibe o botão de retornar para a página anterior. 
-
-Por fim, em relação aos métodos de ambas as classes, eles se fazem presentes
 
 ## Escolha de cores
 
