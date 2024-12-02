@@ -113,7 +113,6 @@ Essa tela recebe informações das seguintes classes: “Carro” e “Piloto”
 - “construirTitleAppBar” (classe Carro): método com o tipo de retorno Widget que irá construir o título da AppBar.
 - “construirTitulo” (classe Carro): método com o tipo de retorno Widget que irá construir os títulos da página.
 
-
 ### Seleção de Cenários
 
 #### Imagem do protótipo
@@ -130,7 +129,7 @@ Os widgets a serem usados na página serão: Image, Text e ListView.
 
 Essa tela recebe informações da classe "Cenario", sendo sua base a mesma que a da tela de Seleção de Carros, e está associadas da seguinte maneira:
 
-- “textosPags”: é uma lista de strings que servirão para alimentar os textos complementares da página (como o título da AppBar, por exemplo).
+- “textosPag”: é uma lista de strings que servirão para alimentar os textos complementares da página (como o título da AppBar, por exemplo).
 - “nome”: é uma string comum e exibe o nome dos cenários na lista.
 - "nomeOg": é uma string simples e alimenta o texto que exibe o nome original do cenário.
 - “img”: é uma lista de string e alimenta a imagem dos carros na lista.
@@ -236,24 +235,22 @@ Os widgets a serem usados na página serão: AppBar, CarouselSlider, Text e Icon
 
 #### Identificação da Associação de Atributos e Métodos
 
+Esta tela recebe as informações das classes "Carro" e "Piloto"; em relação à classe "Carro", essa classe se faz presente na página da seguinte forma:
 
-
-Em relação à classe "Carro", essa classe se faz presente na página da seguinte forma:
-
-- 
-- 
-- 
-- 
-- 
-- 
+- "textosPags": é uma lista de strings que servirão para alimentar os textos complementares da página (como o título da AppBar, por exemplo).
+- “nomeCarro”: é uma string comum e exibe o nome dos carros na lista.
+- “img”: é uma lista de string e alimenta a imagem dos carros na lista.
+- "habilidade": explica a habilidade do carro, o seu funcionamento, e é exibida por um widget de texto.
+- "origem": se trata da origem do carro, basicamente sua história, e é mostrada por meio de um Text.
+- "icons": esta lista de IconData será responsável pela seta de retorno para a tela anterior que fica na AppBar.
 
 Já sobre a classe "Piloto", temos ela se fazendo presente da seguinte forma:
 
-- 
-- 
-- 
-- 
-- 
+- "nomePiloto": é uma string simples e alimenta o texto que exibe o nome do piloto.
+- "imgPiloto": é referente a imagem do piloto do carro em questão.
+- "nacionalidade": é uma string relativa à nacionalidade do piloto e é exibida por um texto.
+- "história": exibida por meio de um widget de texto, esta string mostra a história do piloto.
+- "fim": este atributo é referente ao final do piloto, sua motivação para ganhar a corrida, e é exibida por meio de um widget Text.
 
 E sobre os métodos:
 -"construirTitulo" (classe Carro): este método exibe os títulos da página.
@@ -277,12 +274,12 @@ Os widgets a serem usados na página serão: AppBar, CarouselSlider, Text e Icon
 
 "textosPag": é uma lista de strings que servirão para alimentar os textos complementares da página (como o título da AppBar, por exemplo).
 - "nome": é o nome do cenário em questão e mostra-se por meio do método "construirTitulo" desta mesma classe.
-- "nomeOg": essa 
+- "nomeOg": essa string é responsável pelo nome original do cenário e é mostrada com um Text.
 - "img": é uma lista de string e alimenta as imagens desta página.
 - "desc": alimenta a parte reservada para a descrição do cenário.
 - "estetica": este atributo é referente a parte estética do cenário e é exposto por meio de um Text.
 - "desafios": esta string se refere aos fatores de dificuldade do cenário e é apresentada por meio de um Text.
-- "historia": 
+- "historia": esse atributo se ligará num Text e é relativo à história do cenário.
 - "icons": esta lista de IconData será responsável pela seta de retorno para a tela anterior que fica na AppBar.
 - “construirTitleAppBar”: método com o tipo de retorno Widget que irá construir o título da AppBar.
 - “construirTitulo”: método com o tipo de retorno Widget que irá construir os títulos da página.
