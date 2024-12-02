@@ -53,7 +53,7 @@ Para compor esta tela serão usados os seguintes widgets: AppBar, BottomNavigati
 
 Esta tela será alimentada exclusivamente pela instância da classe “Jogo”, essa ligação será feita da seguinte forma:
 
-- “textosPag”: é uma lista de strings que irá exibir o texto do botão que encaminha para a tela de inspiração.
+- “textosPag”: é uma lista de strings que irá exibir o texto do botão que encaminha para a tela de inspiração e outros textos da página.
 - “titulo”: um atributo string que irá alimentar a AppBar com o título do jogo.
 - “capa”: uma string que irá guardar o caminho da imagem da capa de comercialização, alimentando o widget Image.
 - “sinopse”: um atributo do tipo string que irá possuir a sinopse de Caos Crusier, alimentando o widget Text.
@@ -71,14 +71,14 @@ Esta tela será alimentada exclusivamente pela instância da classe “Jogo”, 
 
 A tela “Arte” será uma simples, porém detalhada, contendo vários carrosséis de imagens e textos explicativos sobre a arte de Caos Cruiser, ela será a fonte de informações sobre o âmbito artístico, incluindo uma lista com as músicas do jogo, com as quais o usuário pode interagir dando iniciando a música ou dando pause. Além disso, esta página também irá conter uma barra superior com o título da página.
 
-Os widgets usados nesta tela serão: Text, CarouselSlider, Image, ListView e SingleChildScrollView.
+Os widgets usados nesta tela serão: Text, CarouselSlider, AudioPlayer, Image, ListView e SingleChildScrollView.
 
 #### Identificação da Associação de Atributos e Métodos
 
 A classe responsável por essa tela é a classe “Arte” e a ligação será feita da seguinte forma:
 
 - “titulo”: é uma string comum e servirá como conteúdo dos widgets de texto que são usados como título das “categorias” (como o HUD, por exemplo).
--“textos”: é uma lista de strings que servirão para alimentar os textos complementares da página (como o título da App Bar ou os nomes das músicas, por exemplo).
+-“textos”: é uma lista de strings que servirão para alimentar os textos complementares da página (como o título da AppBar ou os nomes das músicas, por exemplo).
 - “caminhos”: este atributo é uma string que servirá para abastecer as imagens dos carrosséis e os áudios das músicas com seus respectivos caminhos.
 - “desc”: é uma string comum e irá abastecer as widgets de texto que exibirão a descrição de cada carrossel.
 - "icons": este atributo alimentará os ícones de play e pause das músicas.
@@ -126,7 +126,7 @@ Os widgets a serem usados na página serão: Image, Text e ListView.
 
 Essa tela recebe informações da classe "Cenario", sendo sua base a mesma que a da tela de Seleção de Carros, e está associadas da seguinte maneira:
 
-- “textosPags”: é uma lista de strings e alimenta o título da AppBar.
+- “textosPags”: é uma lista de strings que servirão para alimentar os textos complementares da página (como o título da AppBar, por exemplo).
 - “nome”: é uma string comum e exibe o nome dos cenários na lista.
 - "nomeOg": é uma string simples e alimenta o texto que exibe o nome original do cenário.
 - “img”: é uma lista de string e alimenta a imagem dos carros na lista.
@@ -158,12 +158,39 @@ Para compor seus elementos, a tela Sobre o Jogo recebe a instância da classe "J
 - "tematica": é relativo ao tema do jogo e se mostra por meio de um widget de texto.
 - "motivoJogo": este atributo refere-se ao motivo do jogo estar sendo feito e é ligado a um Text.
 - "controles": sendo uma lista de string, é referente ao controles e mostra para o jogador os controles do jogo com um widget Text.
-- "icons": este atributo será responsável pela seta de retorno para a tela anterior que fica na AppBar.
+- "icons": esta lista de IconData será responsável pela seta de retorno para a tela anterior que fica na AppBar.
 - “construirTitleAppBar”: método com o tipo de retorno Widget que irá construir o título da AppBar.
 - “construirTitulo”: método com o tipo de retorno Widget que irá construir os títulos da página.
 - "construirIconButton": este método exibe o botão de retornar para a página anterior.
 
-### 
+### Nossa Inspiração
+
+#### Imagem do protótipo
+
+<img src="" width = 400px heigth = 500px> <br>
+(Fonte: Yosagi Games, 2024)
+
+#### Descrição da tela
+
+A página “Nossa Inspiração” exibe as informações sobre Enduro, jogo da Activision lançado para Atari que inspirou a equipe a fazer Caos Crusier, a tela porta a descrição dos componentes do jogo, junto de imagens e um vídeo de gameplay. Esta tela contém uma barra superior com o título dela (que neste contexto é “Nossa Inspiração”) e um ícone para voltar para a tela “Home”. Esta página também irá conter a barra superior com o título da página e, à esquerda, um ícone que levará para a tela inicial quando for pressionado.
+
+Os widgets a serem usados na página serão: AppBar, Image, Text, IconButton, VideoPlayer e CarouselSlider.
+
+#### Identificação da Associação de Atributos e Métodos
+
+Esta tela será alimentada pela instância da classe “Enduro” da seguinte forma: 
+
+- "textosPag": é uma lista de strings que servirão para alimentar os textos complementares da página (como o título da AppBar, por exemplo).
+- "titulo": refere-se ao título da nossa inspiração, Enduro, o exibindo ao topo da página.
+- "imgs": é uma lista de string e alimenta as imagens desta página.
+- "desc": alimenta a parte reservada para a descrição de enduro.
+- "eventos": este atributo é relativo aos eventos do jogo e os descreve brevemente.
+- "icons": esta lista de IconData será responsável pela seta de retorno para a tela anterior que fica na AppBar.
+- “construirTitleAppBar”: método com o tipo de retorno Widget que irá construir o título da AppBar.
+- “construirTitulo”: método com o tipo de retorno Widget que irá construir os títulos da página.
+- "construirIconButton": este método exibe o botão de retornar para a página anterior.
+
+### História
 
 #### Imagem do protótipo
 
@@ -178,7 +205,7 @@ Para compor seus elementos, a tela Sobre o Jogo recebe a instância da classe "J
 
 
 
-### 
+### Carros
 
 #### Imagem do protótipo
 
@@ -191,6 +218,35 @@ Para compor seus elementos, a tela Sobre o Jogo recebe a instância da classe "J
 
 #### Identificação da Associação de Atributos e Métodos
 
+
+
+### Cenários
+
+#### Imagem do protótipo
+
+<img src="" width = 400px heigth = 500px> <br>
+(Fonte: Yosagi Games, 2024)
+
+#### Descrição da tela
+
+
+
+#### Identificação da Associação de Atributos e Métodos
+
+
+
+### Devs
+
+#### Imagem do protótipo
+
+<img src="" width = 400px heigth = 500px> <br>
+(Fonte: Yosagi Games, 2024)
+
+#### Descrição da tela
+
+
+
+#### Identificação da Associação de Atributos e Métodos
 
 
 
@@ -198,6 +254,8 @@ Para compor seus elementos, a tela Sobre o Jogo recebe a instância da classe "J
 
 Para a escolha da paleta de cores do aplicativo, foram levadas em consideração as cores escolhidas para compor o jogo que foi a paleta da estética Retrowave. Analisamos quais cores seriam mais interessantes para compor o nosso jogo e a estética retrowave era a que mais combinava, porque além de ser muito presente em mídias relacionadas a corrida e ficção científica, as cores que a compõem se encaixam perfeitamente com o jogo.
 
-A AppBar e a BottomNavigationBar têm as mesmas cores, o fundo será um gradiente entre azul escuro e azul claro e os ícones e texto serão da cor dourada, o que diferencia do HUD do aplicativo, que possui as bordas em um tom dourado. A cor de fundo de todas as telas do aplicativo serão um gradiente de três tons de roxo, partindo de um mais escuro no canto superior direito para um tom mais claro no canto inferior esquerdo, combinando com o HUD que tem um grande foco na cor roxa, e todos os detalhes (como títulos e botões) serão da cor dourada. Por fim, a lista das páginas “Carros” e “Cenários” terá o fundo azul escuro e os textos serão dourados.
+A cor de fundo de todas as telas do aplicativo serão um gradiente de três tons de roxo, partindo de um mais escuro no canto superior direito para um tom mais claro no canto inferior esquerdo, combinando com o HUD que tem um grande foco na cor roxa, e todos os detalhes (como títulos e botões) serão da cor dourada. Por fim, a lista das páginas “Carros” e “Cenários” terá o fundo azul escuro e os textos serão dourados.
+
+Assim como a AppBar possui um gradiente de tons de roxo, partindo de uma tonalidade mais escura no topo e finalizando em uma tonalidade mais clara embaixo, a BottomNavigationBar também segue o mesmo estilo, mas se diferencia ao alpha (um valor que define a transparência da cor, quanto mais alto, mais visível é a cor) ser mais baixo, deixando mais escuro. A cor de fundo das páginas é igualmente um gradiente com tons de roxo, no entanto, diferenciando-se das barras, as cores escolhidas são mais escuras, além disso, atrás do conteúdo também tem um container com um gradiente de tons mais claros de roxo.
 
 As escolhas visam trazer uma aparência suave e aconchegante, para que o usuário se sinta confortável para consultar o aplicativo quando sempre que ele sentir a necessidade.
