@@ -1,33 +1,104 @@
-**_Página sujeita a alterações._**
-
 # Finalidade da Página
 
-Nesta página se encontrão todas as explicações e imagens do aplicativo de Caos Cruiser.
+Esta página tem o intuito de apresentar a prototipação do aplicativo mobile de Caos Crusier.
+
+_Caso queira conferir nosso projeto, veja <a href="https://github.com/YosagiGames/CaosCrusier"> Caos Crusier </a>._
+
+# Descrição da aplicação
+
+O aplicativo móvel relativo a Caos Crusier se trata de um guia para o usuário conhecer mais sobre o jogo e, portanto, se aprofundar no universo dele.
+
+# Protótipo
+
+O aplicativo terá três telas principais e para a prototipação os critérios para definir a distribuição de informações foram considerados:
+-  Quais informações serão usadas no aplicativo;
+- Quantas imagens serão usadas;
+- Quais e quantas imagens serão usadas;
+- A quantidade de telas possíveis e desejadas.
+
+
+_Caso queira ver mais do protótipo, confira <a href="https://www.canva.com/design/DAGUS0-HrpM/wBe-VVEE69slBMRDo9YjbQ/edit?utm_content=DAGUS0-HrpM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"> Canva </a>_
 
 # Widgets a Serem Usados
 
 - AppBar;
+- AudioPlayer;
 - BottomNavigationBar;
+- CarouselSlider;
+- CircleAvatar;
 - Container, BoxDecoration e LinearGradient;
-- Image;
-- Text;
+- ElevatedButton;
 - Icon;
 - IconButton;
-- CircleAvatar;
-- 
-
-_Para ver mais sobre como os widgets serão implementados na aplicação, confira <a href="https://github.com/YosagiGames/AppCaosCruiser/wiki/Widgets"> Widgets do App </a>._
-
-# Protótipo
-
-Para a prototipação, foi pensado como seria a disposição de informações do aplicativo considerando:
-- Quantidade de telas desejada;
-- Quais informações serão usadas;
-- Quantidade de imagens a serem usadas desejada. <br>
-
-_Caso queira ver mais do protótipo, confira <a href="https://www.canva.com/design/DAGUS0-HrpM/wBe-VVEE69slBMRDo9YjbQ/edit?utm_content=DAGUS0-HrpM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"> Canva </a>_
+- Image;
+- ListView;
+- Text;
+- VideoPlayer.
 
 ## Telas
+
+### Home
+
+#### Imagem do protótipo
+
+<img src="https://github.com/user-attachments/assets/e9bb9b52-d675-4007-972a-b9f0e9d8c32c" width = 400px heigth = 500px> <br>
+(Fonte: Yosagi Games, 2024)
+
+#### Descrição da tela
+
+A “Home” é a tela principal e inicial do aplicativo, a página introduz o usuário ao jogo “Caos Crusier”, o fazendo por meio da utilização da capa de comercialização e sinopse do jogo. A tela também contém uma barra superior com o título do jogo, um botão que leva para uma tela a parte que fala sobre a inspiração de Caos Crusier (Enduro, da Atari) e outro que leva para uma tela que fala sobre sobre Caos Crusier de forma mais específica, além de uma barra de navegação inferior que leva para as outras telas da aplicação.
+
+Para compor esta tela serão usados os seguintes widgets: App Bar, Bottom Navigation Bar, Text, Image, Elevated Button e Icon.
+
+#### Identificação da Associação de Atributos e Métodos
+
+Esta tela será alimentada exclusivamente pela instância da classe “Jogo”, essa ligação será feita da seguinte forma:
+
+- “textosPag”: é uma lista de strings que irá exibir o texto do botão que encaminha para a tela de inspiração.
+- “titulo”: um atributo string que irá alimentar a AppBar com o título do jogo.
+- “capa”: uma string que irá guardar o caminho da imagem da capa de comercialização, alimentando o widget Image.
+- “sinopse”: um atributo do tipo string que irá possuir a sinopse de Caos Crusier, alimentando o widget Text.
+- “construirTitleAppBar”: método com o tipo de retorno Widget que irá construir o título da AppBar.
+- “construirTitulo”: método com o tipo de retorno Widget que irá construir os títulos da página.
+
+### Arte
+
+#### Imagem do protótipo
+
+<img src="https://github.com/user-attachments/assets/cefab11a-b088-4bd0-bb2a-b4ed8847f3ad" width = 400px heigth = 500px> <br>
+(Fonte: Yosagi Games, 2024)
+
+#### Descrição da tela
+
+A tela “Arte” será uma simples, porém detalhada, contendo vários carrosséis de imagens e textos explicativos sobre a arte de Caos Cruiser, ela será a fonte de informações sobre o âmbito artístico, incluindo uma lista com as músicas do jogo, com as quais o usuário pode interagir dando iniciando a música ou dando pause. Além disso, esta página também irá conter uma barra superior com o título da página.
+
+Os widgets usados nesta tela serão: Text, CarouselSlider, Image, ListView e SingleChildScrollView.
+
+#### Identificação da Associação de Atributos e Métodos
+
+A classe responsável por essa tela é a classe “Arte” e a ligação será feita da seguinte forma:
+- “titulo”: é uma string comum e servirá como conteúdo dos widgets de texto que são usados como título das -“categorias” (como “HUD”, por exemplo).
+-“textos”: é uma lista de strings que servirão para alimentar os textos complementares da página (como o título da App Bar ou os nomes das músicas, por exemplo).
+- “caminhos”: este atributo é uma string que servirá para abastecer as imagens dos carrosséis e os áudios das músicas com seus respectivos caminhos.
+- “desc”: é uma string comum e irá abastecer as widgets de texto que exibirão a descrição de cada carrossel.
+icons: este atributo alimentará os ícones de play e pause das músicas.
+- “construirTitleAppBar”: método com o tipo de retorno Widget que irá construir o título da AppBar.
+- “construirTitulo”: método com o tipo de retorno Widget que irá construir os títulos da página.
+
+### Sobre o Jogo
+
+#### Imagem do protótipo
+
+<img src="https://github.com/user-attachments/assets/d1c6c160-3ed5-4ad8-a3b2-a158ca1a5cb1" width = 400px heigth = 500px> <br>
+(Fonte: Yosagi Games, 2024)
+
+#### Descrição da tela
+
+A tela “Sobre o Jogo” é a segunda da aplicação, ela apresenta Caos Crusier de uma forma mais específica e detalhada, descrevendo as características detalhadas do jogo, o objetivo final, a temática e o motivo de Caos Crusier estar sendo feito por meio de textos e usando imagens retiradas de dentro do jogo. Esta página também irá conter a barra superior com o título da página e, à esquerda, um ícone que voltará para a tela inicial ao ser pressionado e, além disso, um botão que levará para a página de História.
+
+Os widgets a serem usados na página serão: AppBar, BottomNavigationBar, Text, Image, ElevatedButton e IconButton.
+
+#### Identificação da Associação de Atributos e Métodos
 
 
 
