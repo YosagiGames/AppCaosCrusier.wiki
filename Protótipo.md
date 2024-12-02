@@ -26,7 +26,6 @@ _Caso queira ver mais do protótipo, confira <a href="https://www.canva.com/desi
 - BottomNavigationBar;
 - CarouselSlider;
 - CircleAvatar;
-- Container, BoxDecoration e LinearGradient;
 - ElevatedButton;
 - Icon;
 - IconButton;
@@ -48,7 +47,7 @@ _Caso queira ver mais do protótipo, confira <a href="https://www.canva.com/desi
 
 A “Home” é a tela principal e inicial do aplicativo, a página introduz o usuário ao jogo “Caos Crusier”, o fazendo por meio da utilização da capa de comercialização e sinopse do jogo. A tela também contém uma barra superior com o título do jogo, um botão que leva para uma tela a parte que fala sobre a inspiração de Caos Crusier (Enduro, da Atari) e outro que leva para uma tela que fala sobre sobre Caos Crusier de forma mais específica, além de uma barra de navegação inferior que leva para as outras telas da aplicação.
 
-Para compor esta tela serão usados os seguintes widgets: App Bar, Bottom Navigation Bar, Text, Image, Elevated Button e Icon.
+Para compor esta tela serão usados os seguintes widgets: AppBar, BottomNavigationBar, Text, Image, ElevatedButton e Icon.
 
 #### Identificação da Associação de Atributos e Métodos
 
@@ -77,6 +76,7 @@ Os widgets usados nesta tela serão: Text, CarouselSlider, Image, ListView e Sin
 #### Identificação da Associação de Atributos e Métodos
 
 A classe responsável por essa tela é a classe “Arte” e a ligação será feita da seguinte forma:
+
 - “titulo”: é uma string comum e servirá como conteúdo dos widgets de texto que são usados como título das “categorias” (como o HUD, por exemplo).
 -“textos”: é uma lista de strings que servirão para alimentar os textos complementares da página (como o título da App Bar ou os nomes das músicas, por exemplo).
 - “caminhos”: este atributo é uma string que servirá para abastecer as imagens dos carrosséis e os áudios das músicas com seus respectivos caminhos.
@@ -101,6 +101,7 @@ Os widgets a serem usados na página serão: Image, Text e ListView.
 #### Identificação da Associação de Atributos e Métodos
 
 Essa tela recebe informações das seguintes classes: “Carro” e “Piloto”, e estão associadas da seguinte maneira:
+
 - “textosPags” (classe Carro): é uma lista de strings e alimenta o título da AppBar.
 - “nomeCarro” (classe Carro): é uma string comum e exibe o nome dos carros na lista.
 - "nomePiloto" (classe Piloto): é uma string simples e alimenta o texto que exibe o nome do piloto.
@@ -119,11 +120,12 @@ Essa tela recebe informações das seguintes classes: “Carro” e “Piloto”
 #### Descrição da tela
 
 A tela de seleção de cenário tem o intuito de exibir uma lista de todos os cenários do jogo, portando o nome do cenário, uma imagem dele e seu nome original. Além disso, esta página também irá conter uma barra superior com o título do jogo.
-Os widgets a serem usados na página serão: Image, Text e List View.
+Os widgets a serem usados na página serão: Image, Text e ListView.
 
 #### Identificação da Associação de Atributos e Métodos
 
 Essa tela recebe informações da classe "Cenario", sendo sua base a mesma que a da tela de Seleção de Carros, e está associadas da seguinte maneira:
+
 - “textosPags”: é uma lista de strings e alimenta o título da AppBar.
 - “nome”: é uma string comum e exibe o nome dos cenários na lista.
 - "nomeOg": é uma string simples e alimenta o texto que exibe o nome original do cenário.
@@ -146,7 +148,20 @@ Os widgets a serem usados na página serão: AppBar, BottomNavigationBar, Text, 
 
 #### Identificação da Associação de Atributos e Métodos
 
-Para compor seus elementos, a 
+Para compor seus elementos, a tela Sobre o Jogo recebe a instância da classe "Jogo" pela navegação e se faz presente da seguinte forma:
+
+- “textosPag”: é uma lista de strings que irá exibir o texto do botão que encaminha para a tela de inspiração.
+- “titulo”: um atributo string que irá alimentar a AppBar com o título do jogo.
+- "imgs": é uma lista de string que armazena os caminhos das imagens que compõem a página.
+- "caracteristicas": se trata das características do jogo e é apresentado por meio de um widget de texto.
+- "objetivo": é referente ao objetivo do jogo, sendo exibido em um text.
+- "tematica": é relativo ao tema do jogo e se mostra por meio de um widget de texto.
+- "motivoJogo": este atributo refere-se ao motivo do jogo estar sendo feito e é ligado a um Text.
+- "controles": sendo uma lista de string, é referente ao controles e mostra para o jogador os controles do jogo com um widget Text.
+- "icons": este atributo será responsável pela seta de retorno para a tela anterior que fica na AppBar.
+- “construirTitleAppBar”: método com o tipo de retorno Widget que irá construir o título da AppBar.
+- “construirTitulo”: método com o tipo de retorno Widget que irá construir os títulos da página.
+- "construirIconButton": este método exibe o botão de retornar para a página anterior.
 
 ### 
 
