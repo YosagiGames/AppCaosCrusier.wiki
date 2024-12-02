@@ -199,7 +199,9 @@ Esta tela será alimentada pela instância da classe “Enduro” da seguinte fo
 
 #### Descrição da tela
 
+A tela “História” será sobre a história de Caos Crusier e, sendo uma página simples, ela irá conter imagens que mostrarão o que está sendo falado nos textos, estes que irão detalhar os aspectos da história do jogo, como origem do universo, a história geral e até mesmo o surgimento da corrida. Esta página também irá possuir uma barra superior com o título dela (que neste caso é “História”) e um ícone interativo para retornar para a tela “Sobre o Jogo”. Esta página também irá conter a barra superior com o título da página e, à esquerda, um ícone que levará para a tela sobre o jogo quando for pressionado.
 
+Os widgets que estarão presentes nesta tela são: Text, Image, IconButton e SingleChildScrollView.
 
 #### Identificação da Associação de Atributos e Métodos
 
@@ -214,7 +216,9 @@ Esta tela será alimentada pela instância da classe “Enduro” da seguinte fo
 
 #### Descrição da tela
 
+A tela “Carro” é simples, ela se refere ao carro específico ao qual o usuário irá clicar no card, e seu conteúdo é sobre os carros e pilotos, portando as seguintes informações: nome do carro, imagens do carro junto da imagem do piloto, habilidade e origem do carro e, por fim, o nome, nacionalidade, história e final do piloto. Esta página também irá conter a barra superior com o título da página e, à esquerda, um ícone que levará para a tela de seleção de carros quando for pressionado.
 
+Os widgets a serem usados na página serão: AppBar, CarouselSlider, Text e IconButton.
 
 #### Identificação da Associação de Atributos e Métodos
 
@@ -229,7 +233,9 @@ Esta tela será alimentada pela instância da classe “Enduro” da seguinte fo
 
 #### Descrição da tela
 
+A tela “Cenário” é similar à de carros, ela diz respeito ao cenário ao qual o usuário escolher, ela diz respeito ao cenário ao qual o usuário escolher, e seu conteúdo é sobre esse cenário específico e contém as seguintes informações: nome do cenário, nome original, imagens, descrição do cenário, estética, desafios e história. Esta página também irá conter a barra superior com o título da página e, à esquerda, um ícone que levará para a tela de seleção de cenários quando for pressionado.
 
+Os widgets a serem usados na página serão: AppBar, CarouselSlider, Text e IconButton.
 
 #### Identificação da Associação de Atributos e Métodos
 
@@ -244,7 +250,9 @@ Esta tela será alimentada pela instância da classe “Enduro” da seguinte fo
 
 #### Descrição da tela
 
+A tela de créditos serve para mostrar a empresa e equipe responsável por desenvolver Caos Crusier, apresentando o nome, a logo e uma breve introdução à empresa e, em seguida, lista todos os integrantes da equipe de desenvolvimento do jogo, exibindo o nome, uma foto e a função que teve durante a produção do projeto. Esta página também irá conter a barra superior com o título da página e, à esquerda, um ícone que levará para a tela inicial quando for pressionado.
 
+Os widgets a serem usados na página serão: AppBar, CircleAvatar, ListView, Image, Text e IconButton.
 
 #### Identificação da Associação de Atributos e Métodos
 
