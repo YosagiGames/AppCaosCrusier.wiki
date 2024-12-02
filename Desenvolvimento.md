@@ -10,7 +10,8 @@ A aplicação tendo o funcionamento de ser um aplicativo informativo tem como ba
 
 ### Imagem
 
-
+<img src="https://github.com/user-attachments/assets/fbfb0d4e-9894-4e50-9c00-cd9ee76237b1" height = 500px width = 250px><br>
+(Fonte: Yosagi Games, 2024)
 
 ### Descrição
 
@@ -26,9 +27,16 @@ A Main teve várias alterações ao longo do desenvolvimento, mas a principal qu
 
 ## Sobre o Jogo
 
-### Imagem(ns) 
+### Imagem(ns)
 
+<img src="https://github.com/user-attachments/assets/84a34b33-84bb-47ee-9632-57a3890b4110" height = 500px width = 250px><br>
+(Fonte: Yosagi Games, 2024) <br>
 
+<img src="https://github.com/user-attachments/assets/f4c45714-9115-40a1-9ec1-11d9428896cf" height = 500px width = 250px><br>
+(Fonte: Yosagi Games, 2024) <br>
+
+<img src="https://github.com/user-attachments/assets/9fc9aa3c-1819-41d6-8f60-aea98d61da9d" height = 500px width = 250px><br>
+(Fonte: Yosagi Games, 2024) <br>
 
 ### Descrição
 
@@ -44,9 +52,10 @@ A única alteração feita nesta página foi a adição de um ElevatedButton que
 
 ## Seleção de Carros e Cenários
 
-### Imagem(ns) 
+### Imagem
 
-
+<img src="https://github.com/user-attachments/assets/d28d7ed0-3b04-4aa7-8919-f12922a7f1fa" height = 500px width = 250px><br>
+(Fonte: Yosagi Games, 2024) <br>
 
 ### Descrição
 
@@ -62,9 +71,13 @@ As únicas alterações realizadas nesta página foram a unificação das págin
 
 ## Carros
 
-### Imagem(ns) 
+### Imagens)
 
+<img src="https://github.com/user-attachments/assets/7e31d822-715c-4e60-ab77-52d4642e720e" height = 400px width = 200px><br>
+(Fonte: Yosagi Games, 2024) <br>
 
+<img src="https://github.com/user-attachments/assets/76c02cc6-534e-4dcd-ae88-4fcb8d22ae10" height = 400px width = 200px><br>
+(Fonte: Yosagi Games, 2024) <br>
 
 ### Descrição
 
@@ -74,9 +87,13 @@ Como parte da decoração da página, existem containers coloridos com gradiente
 
 ## Cenários
 
-### Imagem(ns) 
+### Imagens
 
+<img src="https://github.com/user-attachments/assets/dcd02c9f-9b6b-4fdc-b791-18dc777d694b" height = 400px width = 200px><br>
+(Fonte: Yosagi Games, 2024 <br>
 
+<img src="https://github.com/user-attachments/assets/2b9cddea-040e-4603-aefd-9f1cd15d2629" height = 400px width = 200px><br>
+(Fonte: Yosagi Games, 2024) <br>
 
 ### Descrição
 
@@ -86,9 +103,13 @@ Como parte da decoração da página, existem containers coloridos com gradiente
 
 ## Nossa Inspiração
 
-### Imagem(ns) 
+### Imagens
 
+<img src="https://github.com/user-attachments/assets/a9f5cab1-be03-491f-a32e-a88ed506e2e6" height = 400px width = 200px><br>
+(Fonte: Yosagi Games, 2024) <br>
 
+<img src="https://github.com/user-attachments/assets/5a89a492-6566-4157-b6f0-491263a6645b" height = 400px width = 200px><br>
+(Fonte: Yosagi Games, 2024) <br>
 
 ### Descrição
 
@@ -102,9 +123,13 @@ Devido à adversidades, foi necessário remover o pedaço da página que era res
 
 ## História
 
-### Imagem(ns) 
+### Imagens
 
+<img src="https://github.com/user-attachments/assets/a9af8296-dbf2-460e-89eb-11bb8198d29b" height = 400px width = 200px><br>
+(Fonte: Yosagi Games, 2024) <br>
 
+<img src="https://github.com/user-attachments/assets/c9255d3f-506e-444a-bb3d-ffc83d7b091a" height = 400px width = 200px><br>
+(Fonte: Yosagi Games, 2024) <br>
 
 ### Descrição
 
@@ -118,9 +143,13 @@ A única diferenciação da página finalizada para a prototipação é que a ve
 
 ## Créditos
 
-### Imagem(ns) 
+### Imagens
 
+<img src="https://github.com/user-attachments/assets/cc5b8d23-abf8-4cba-8289-d70f66738756" height = 400px width = 200px><br>
+(Fonte: Yosagi Games, 2024) <br>
 
+<img src="https://github.com/user-attachments/assets/144a39ce-76cc-49cd-b74e-b62b250e3edc" height = 400px width = 200px><br>
+(Fonte: Yosagi Games, 2024) <br>
 
 ### Descrição
 
