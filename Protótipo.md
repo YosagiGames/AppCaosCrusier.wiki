@@ -114,7 +114,7 @@ Essa tela recebe informações das seguintes classes: “Carro” e “Piloto”
 
 #### Imagem do protótipo
 
-<img src="" width = 400px heigth = 500px> <br>
+<img src="https://github.com/user-attachments/assets/75563231-ecfc-4569-a6ba-5b84ded818f3" width = 400px heigth = 500px> <br>
 (Fonte: Yosagi Games, 2024)
 
 #### Descrição da tela
