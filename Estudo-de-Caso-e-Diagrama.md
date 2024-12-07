@@ -10,7 +10,7 @@ O projeto da aplicação mobile de Caos Crusier é de um aplicativo informativo 
 
 ## Diagrama de Classes
 
-![diagrama de classes](https://github.com/user-attachments/assets/881a23d5-76b6-4934-8cd7-774c7259e98a)
+![diagrama de classes](https://github.com/user-attachments/assets/5a8bbc39-3e05-4920-a313-278899899f3e)
 
 ### Classe: Jogo
 
