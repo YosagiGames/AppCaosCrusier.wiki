@@ -247,7 +247,6 @@ Esta tela recebe as informações das classes "Carro" e "Piloto"; em relação �
 Já sobre a classe "Piloto", temos ela se fazendo presente da seguinte forma:
 
 - "nomePiloto": é uma string simples e alimenta o texto que exibe o nome do piloto.
-- "imgPiloto": é referente a imagem do piloto do carro em questão.
 - "nacionalidade": é uma string relativa à nacionalidade do piloto e é exibida por um texto.
 - "história": exibida por meio de um widget de texto, esta string mostra a história do piloto.
 - "fim": este atributo é referente ao final do piloto, sua motivação para ganhar a corrida, e é exibida por meio de um widget Text.
